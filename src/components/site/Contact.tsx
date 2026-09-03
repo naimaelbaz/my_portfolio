@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { toast } from "sonner";
+import { Reveal } from "./Reveal";
 
 export function Contact() {
   const [sending, setSending] = useState(false);

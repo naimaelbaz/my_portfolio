@@ -1,5 +1,6 @@
 import { Download, Mail } from "lucide-react";
 import portrait from "@/assets/portrait-about.png";
+import { Reveal } from "./Reveal";
 
 const facts = [
   { label: "Name", value: "Naima El Baz" },

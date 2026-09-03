@@ -1,4 +1,5 @@
 import { Layers, MonitorSmartphone, Server } from "lucide-react";
+import { Reveal } from "./Reveal";
 
 const services = [
   {

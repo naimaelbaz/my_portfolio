@@ -35,7 +35,7 @@ export function ProjectsPreview() {
           ref={trackRef}
           className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
-          {projects.map((p, i) => (
+          {projects.map((p) => (
             <article
               key={p.slug}
               className="w-[85%] shrink-0 snap-center overflow-hidden rounded-3xl bg-card transition-transform duration-300 hover:-translate-y-1.5 sm:w-[60%] lg:w-[calc(33.333%-1rem)]"

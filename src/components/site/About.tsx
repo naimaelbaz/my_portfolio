@@ -1,5 +1,6 @@
 import { Download, Mail } from "lucide-react";
 import portrait from "@/assets/portrait-about.png";
+import { Reveal } from "./Reveal";
 
 const facts = [
   { label: "Name", value: "Naima El Baz" },
@@ -12,7 +13,7 @@ export function About() {
   return (
     <section id="about" className="relative overflow-hidden bg-ink py-20 sm:py-28">
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center">
-        <div className="relative">
+        <Reveal className="relative">
           <div className="absolute left-1/2 top-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 blob bg-clay/60 sm:h-80 sm:w-80" />
           <span
             aria-hidden
@@ -29,9 +30,9 @@ export function About() {
             height={1104}
             className="relative z-10 mx-auto w-full max-w-xs sm:max-w-sm"
           />
-        </div>
+        </Reveal>
 
-        <div>
+        <Reveal delay={150}>
           <h2 className="font-display text-3xl text-copper sm:text-4xl">ABOUT ME</h2>
           <div className="mt-5 space-y-3 text-sm leading-relaxed text-cream/75 sm:text-base">
             <p>
@@ -73,7 +74,7 @@ export function About() {
               <Download className="h-4 w-4" /> Download CV
             </a>
           </div>
-        </div>
+        </Reveal>
       </div>
 
       <p className="watermark pointer-events-none absolute bottom-2 left-2 text-6xl sm:text-8xl lg:text-[7rem]">

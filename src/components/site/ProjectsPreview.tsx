@@ -37,7 +37,7 @@ export function ProjectsPreview() {
           {projects.map((p) => (
             <article
               key={p.slug}
-              className="w-[85%] shrink-0 snap-center overflow-hidden rounded-3xl bg-card sm:w-[60%] lg:w-[calc(33.333%-1rem)]"
+              className="w-[85%] shrink-0 snap-center overflow-hidden rounded-3xl bg-card transition-transform duration-300 hover:-translate-y-1.5 sm:w-[60%] lg:w-[calc(33.333%-1rem)]"
             >
               <img
                 src={p.image}
@@ -45,7 +45,7 @@ export function ProjectsPreview() {
                 loading="lazy"
                 width={1280}
                 height={800}
-                className="h-48 w-full object-cover"
+                className="h-48 w-full object-cover transition-transform duration-500 hover:scale-105"
               />
               <div className="p-6">
                 <h3 className="font-display text-xl text-copper">{p.title}</h3>

@@ -30,9 +30,9 @@ export function About() {
             height={1104}
             className="relative z-10 mx-auto w-full max-w-xs sm:max-w-sm"
           />
-        </div>
+        </Reveal>
 
-        <div>
+        <Reveal delay={150}>
           <h2 className="font-display text-3xl text-copper sm:text-4xl">ABOUT ME</h2>
           <div className="mt-5 space-y-3 text-sm leading-relaxed text-cream/75 sm:text-base">
             <p>

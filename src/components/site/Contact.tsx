@@ -65,7 +65,7 @@ export function Contact() {
               </button>
             </div>
           </form>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

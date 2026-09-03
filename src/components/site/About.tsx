@@ -13,7 +13,7 @@ export function About() {
   return (
     <section id="about" className="relative overflow-hidden bg-ink py-20 sm:py-28">
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center">
-        <div className="relative">
+        <Reveal className="relative">
           <div className="absolute left-1/2 top-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 blob bg-clay/60 sm:h-80 sm:w-80" />
           <span
             aria-hidden

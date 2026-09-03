@@ -1,3 +1,5 @@
+import { Reveal } from "./Reveal";
+
 const rings = [
   { label: "Front-End", value: 90 },
   { label: "Back-End", value: 82 },

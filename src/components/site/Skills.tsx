@@ -69,16 +69,16 @@ export function Skills() {
         </h2>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {rings.map((r) => (
-            <div key={r.label} className="card-soft p-6">
+          {rings.map((r, i) => (
+            <Reveal key={r.label} delay={i * 120} className="card-soft p-6">
               <Ring {...r} />
-            </div>
+            </Reveal>
           ))}
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-3">
-          {groups.map((g) => (
-            <div key={g.title} className="card-soft p-6">
+          {groups.map((g, i) => (
+            <Reveal key={g.title} delay={i * 150} className="card-soft p-6">
               <h3 className="font-display text-lg tracking-wide text-copper">
                 {g.title}
               </h3>

@@ -2,7 +2,6 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { useRef } from "react";
 import { projects } from "@/data/projects";
-import { Reveal } from "./Reveal";
 
 export function ProjectsPreview() {
   const trackRef = useRef<HTMLDivElement>(null);

@@ -2,10 +2,12 @@ import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
-const links = [
-  { label: "Home", to: "/", hash: undefined as string | undefined },
+type NavLink = { label: string; to: "/" | "/projects"; hash?: string };
+
+const links: NavLink[] = [
+  { label: "Home", to: "/" },
   { label: "About", to: "/", hash: "about" },
-  { label: "Projects", to: "/projects", hash: undefined },
+  { label: "Projects", to: "/projects" },
   { label: "Services", to: "/", hash: "services" },
   { label: "Contact", to: "/", hash: "contact" },
 ];
@@ -28,7 +30,7 @@ export function SiteNav() {
             <li key={l.label}>
               <Link
                 to={l.to}
-                hash={l.hash}
+                {...(l.hash ? { hash: l.hash } : {})}
                 className="text-sm font-medium text-cream/75 transition-colors hover:text-copper"
                 activeOptions={{ exact: true, includeHash: false }}
                 activeProps={{ className: "text-copper" }}
@@ -55,7 +57,7 @@ export function SiteNav() {
             <li key={l.label}>
               <Link
                 to={l.to}
-                hash={l.hash}
+                {...(l.hash ? { hash: l.hash } : {})}
                 onClick={() => setOpen(false)}
                 className="block rounded-2xl px-4 py-3 text-sm font-medium text-cream/80 hover:bg-secondary hover:text-copper"
               >

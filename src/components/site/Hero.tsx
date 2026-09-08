@@ -1,9 +1,9 @@
-import { ArrowRight, ChevronDown, Github, Linkedin, Twitter } from "lucide-react";
+import { ArrowRight, ArrowDown, ArrowUpRight, Github, Linkedin, Twitter } from "lucide-react";
 import portrait from "@/assets/portrait-hero.png";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-forest pt-28 pb-40 sm:pb-52">
+    <section className="relative overflow-hidden bg-gradient-to-b from-forest-deep to-forest pt-28 pb-40 sm:pb-52">
       {/* organic background shapes */}
       <div className="animate-drift pointer-events-none absolute left-1/2 top-24 h-[420px] w-[420px] -translate-x-1/2 blob bg-forest-soft/45 sm:h-[520px] sm:w-[520px]" />
       <div className="pointer-events-none absolute left-[18%] top-64 h-[300px] w-[340px] blob bg-clay/55" />
@@ -79,21 +79,60 @@ export function Hero() {
         </div>
       </div>
 
-      {/* scroll down indicator */}
+      {/* NEW Circular Contact Me Button (Bottom Left) */}
+      <a
+        href="#contact"
+        aria-label="Contact Me"
+        className="group absolute bottom-8 left-6 z-20 flex h-28 w-28 items-center justify-center transition-transform hover:scale-105 sm:bottom-12 sm:left-12"
+      >
+        {/* Rotating Circular Text */}
+        <svg
+          viewBox="0 0 100 100"
+          className="absolute inset-0 h-full w-full animate-[spin_12s_linear_infinite] fill-black"
+        >
+          <path
+            id="textPath"
+            d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
+            fill="none"
+          />
+          <text className="text-[12px] font-bold tracking-[0.22em] uppercase">
+            <textPath href="#textPath" startOffset="0%">
+              • CONTACT ME • CONTACT ME
+            </textPath>
+          </text>
+        </svg>
+
+        {/* Center Black Circle with Arrow */}
+        <div className="grid h-12 w-12 place-items-center rounded-full bg-black text-cream transition-transform group-hover:scale-110">
+          <ArrowUpRight className="h-5 w-5 transition-transform group-hover:rotate-45" />
+        </div>
+      </a>
+
+      {/* NEW scroll down indicator aligned to the right */}
       <a
         href="#about"
         aria-label="Scroll down to about section"
-        className="group absolute bottom-16 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-cream/60 transition-colors hover:text-copper sm:bottom-20"
+        className="group absolute bottom-0 right-4 z-20 flex flex-col items-center transition-transform hover:translate-y-1"
       >
-        <span className="text-[10px] font-semibold tracking-[0.3em]">SCROLL DOWN</span>
-        <span className="animate-float grid h-10 w-10 place-items-center rounded-full border border-cream/30 group-hover:border-copper">
-          <ChevronDown className="h-5 w-5" />
-        </span>
-      </a>
+        {/* Top Connecting Line */}
+        <div className="h-9 w-0.5 bg-copper" />
 
-      <p className="watermark pointer-events-none absolute bottom-4 left-2 text-6xl sm:text-8xl lg:text-[7rem]">
-        About me
-      </p>
+        {/* Pill with Vertical Text */}
+        <div className="flex items-center justify-center rounded-full bg-copper px-1.5 py-5 text-black">
+          <span
+            className="text-[11px] font-bold tracking-widest uppercase select-none"
+            style={{ writingMode: "vertical-rl" }}
+          >
+            SCROLL DOWN
+          </span>
+        </div>
+
+        {/* Bottom Connecting Line */}
+        <div className="h-8 w-0.5 bg-copper" />
+
+        {/* Arrow Down Icon */}
+        <ArrowDown className="h-5 w-5 text-copper -mt-1 transition-transform group-hover:translate-y-1" />
+      </a>
     </section>
   );
 }

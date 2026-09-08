@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import logo from '../../assets/logo.svg'
 
 type NavLink = { label: string; to: "/" | "/projects"; hash?: string };
 
@@ -19,19 +20,16 @@ export function SiteNav() {
     <header className="absolute inset-x-0 top-0 z-50">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-6 sm:px-8">
         <Link to="/" className="flex items-center gap-2">
-          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-md bg-copper font-display text-lg text-primary-foreground">
-            E
-          </span>
-          <span className="font-display text-2xl tracking-wide text-cream">el baz</span>
+          <img src={logo} alt="Logo" className="h-auto w-32 shrink-0 object-contain" />
         </Link>
 
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="hidden items-center gap-15 md:flex">
           {links.map((l) => (
             <li key={l.label}>
               <Link
                 to={l.to}
                 {...(l.hash ? { hash: l.hash } : {})}
-                className="text-sm font-medium text-cream/75 transition-colors hover:text-copper"
+                className="font-sans text-sm font-medium text-cream/75 transition-colors hover:text-copper"
                 activeOptions={{ exact: true, includeHash: false }}
                 activeProps={{ className: "text-copper" }}
               >

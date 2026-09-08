@@ -1,42 +1,56 @@
-import { ArrowRight, ArrowDown, ArrowUpRight, Github, Linkedin, Twitter } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Github, Linkedin, Twitter, MoveRight } from "lucide-react";
 import portrait from "@/assets/portrait-hero.png";
 
 export function Hero() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-b from-forest-deep to-forest pt-28 pb-40 sm:pb-52">
-      {/* organic background shapes */}
-      <div className="animate-drift pointer-events-none absolute left-1/2 top-24 h-[420px] w-[420px] -translate-x-1/2 blob bg-forest-soft/45 sm:h-[520px] sm:w-[520px]" />
-      <div className="pointer-events-none absolute left-[18%] top-64 h-[300px] w-[340px] blob bg-clay/55" />
-
-      <div className="relative mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:items-center">
+      <div className="relative mx-auto grid max-w-7xl gap-10 px-5 z-100 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:items-center">
         {/* left pills */}
-        <div className="flex flex-col items-start gap-3">
-          <span className="pill-dark animate-fade-in px-7 py-3 text-lg sm:text-xl">Develop</span>
+        <div className="flex flex-col items-start gap-1 bottom-8">
+          {/* First Pill: Develop */}
+          <span className="animate-fade-in rounded-full bg-black px-5 py-3.5 text-xl font-bold text-white shadow-lg sm:text-2xl">
+            Develop
+          </span>
+
+          {/* Second Pill: Arrow Icon + For real */}
           <span
-            className="pill-dark animate-fade-in ml-4 flex items-center gap-3 py-3 pl-3 pr-7 text-lg sm:text-xl"
+            className="animate-fade-in ml-6 flex items-center gap-3.5 rounded-full bg-black py-2 pl-2 pr-8 text-xl font-bold text-white shadow-lg sm:text-2xl"
             style={{ animationDelay: "150ms" }}
           >
-            <span className="grid h-8 w-14 place-items-center rounded-full bg-copper-soft text-primary-foreground">
-              <ArrowRight className="h-4 w-4" />
+            <span className="grid h-10 w-16 place-items-center rounded-full bg-[#5B5E4D] text-white">
+              <MoveRight className="h-5 w-5" />
             </span>
             For real
           </span>
+
+          {/* Third Pill: Solutions */}
           <span
-            className="pill-dark animate-fade-in ml-1 px-7 py-3 text-lg sm:text-xl"
+            className="animate-fade-in ml-2 rounded-full bg-black px-8 py-3.5 text-xl font-bold text-white shadow-lg sm:text-2xl"
             style={{ animationDelay: "300ms" }}
           >
             Solutions
           </span>
         </div>
 
-        {/* portrait */}
-        <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
+        {/* portrait with organic shape cluster */}
+        <div className="relative mx-auto flex w-full max-w-md items-center justify-center lg:max-w-lg">
+          <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
+    
+            <div className="absolute bottom-14 right-1 h-72 w-80 rounded-[20%_90%_50%_50%/20%_80%_30%_40%] bg-[#000000]/64 border-2 border-[#4D2C15] sm:h-72 sm:w-72 lg:h-90 lg:w-92" />
+
+            <div className="absolute bottom-14 right-62 h-72 w-72 rounded-[50%_50%_50%_50%/60%_50%_50%_40%] bg-[#825937]/59 border-2 border-[#032429] sm:h-72 sm:w-72 lg:h-88 lg:w-88" />
+            <div className="absolute -top-6 -left-1 h-72 w-72 rounded-[40%_60%_70%_30%/50%_60%_40%_50%] bg-[#37453B]/80 border-2 border-[#825937] sm:h-80 sm:w-80 lg:h-96 lg:w-96" />
+
+            {/* Bottom-Right Dark Charcoal Blob */}
+          </div>
+
+          {/* PORTRAIT IMAGE */}
           <img
             src={portrait}
             alt="Naima El Baz, full-stack developer"
-            width={912}
-            height={1104}
-            className="relative z-10 mx-auto w-full animate-[scale-in_0.7s_ease-out] drop-shadow-2xl"
+            width={950}
+            height={1150}
+            className="relative z-10 mx-auto w-full animate-[scale-in_0.7s_ease-out] drop-shadow-2xl object-contain"
           />
         </div>
 

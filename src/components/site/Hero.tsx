@@ -35,22 +35,55 @@ export function Hero() {
         {/* portrait with organic shape cluster */}
         <div className="relative mx-auto flex w-full max-w-md items-center justify-center lg:max-w-lg">
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-    
-            <div className="absolute bottom-14 right-1 h-72 w-80 rounded-[20%_90%_50%_50%/20%_80%_30%_40%] bg-[#000000]/64 border-2 border-[#4D2C15] sm:h-72 sm:w-72 lg:h-90 lg:w-92" />
+            {/* Black Blob - Subtle Vertical Float */}
+            <div
+              style={{
+                animation: "floatY 5s ease-in-out infinite",
+              }}
+              className="absolute bottom-14 right-1 h-72 w-80 rounded-[20%_90%_50%_50%/20%_80%_30%_40%] bg-[#000000]/64 border-2 border-[#4D2C15] sm:h-72 sm:w-72 lg:h-90 lg:w-92"
+            />
 
-            <div className="absolute bottom-14 right-62 h-72 w-72 rounded-[50%_50%_50%_50%/60%_50%_50%_40%] bg-[#825937]/59 border-2 border-[#032429] sm:h-72 sm:w-72 lg:h-88 lg:w-88" />
-            <div className="absolute -top-6 -left-1 h-72 w-72 rounded-[40%_60%_70%_30%/50%_60%_40%_50%] bg-[#37453B]/80 border-2 border-[#825937] sm:h-80 sm:w-80 lg:h-96 lg:w-96" />
+            {/* Brown Blob - Subtle Horizontal Float */}
+            <div
+              style={{
+                animation: "floatX 6.5s ease-in-out infinite",
+              }}
+              className="absolute bottom-14 right-62 h-72 w-72 rounded-[50%_50%_50%_50%/60%_50%_50%_40%] bg-[#825937]/59 border-2 border-[#032429] sm:h-72 sm:w-72 lg:h-88 lg:w-88"
+            />
 
-            {/* Bottom-Right Dark Charcoal Blob */}
+            {/* Green Blob - Subtle Diagonal Float */}
+            <div
+              style={{
+                animation: "floatDiag 5.8s ease-in-out infinite",
+              }}
+              className="absolute -top-6 -left-1 h-72 w-72 rounded-[40%_60%_70%_30%/50%_60%_40%_50%] bg-[#37453B]/80 border-2 border-[#825937] sm:h-80 sm:w-80 lg:h-96 lg:w-96"
+            />
+
+            {/* Inline Keyframe Definitions (Renders pure CSS keyframes directly into DOM) */}
+            <style>{`
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes floatX {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateY(5px); }
+      }
+      @keyframes floatDiag {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translateX(4px); }
+      }
+    `}</style>
           </div>
+
 
           {/* PORTRAIT IMAGE */}
           <img
             src={portrait}
             alt="Naima El Baz, full-stack developer"
             width={950}
-            height={1150}
-            className="relative z-10 mx-auto w-full animate-[scale-in_0.7s_ease-out] drop-shadow-2xl object-contain"
+            height={115}
+            className="relative z-10 mx-auto h-[400px] sm:h-[500px] lg:h-[600px] w-auto animate-[scale-in_0.7s_ease-out] drop-shadow-2xl object-contain"
           />
         </div>
 
@@ -65,10 +98,10 @@ export function Hero() {
           <p className="mt-4 font-display text-lg tracking-wide text-cream">
             Full-stack Developer
           </p>
-          <ul className="mt-4 space-y-2 text-sm leading-relaxed text-cream/70">
-            <li>Building a precise, bold, and functional web.</li>
+          <ul className="font-joan mt-3 space-y-2 text-sm leading-relaxed text-cream/70">
+            <li>I design and build full-stack web products end-to-end — from clean, scalable code to interfaces people actually enjoy using.</li>
             <li>
-              I care about quality and growth, aiming to create impactful projects.
+              My focus is simple: fast load times, thoughtful UX, and details that hold up under real-world use. I'm currently growing my skills across the stack, one shipped project at a time.
             </li>
           </ul>
 

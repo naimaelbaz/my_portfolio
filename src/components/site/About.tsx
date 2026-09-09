@@ -12,7 +12,7 @@ const facts = [
 export function About() {
   return (
     <section id="about" className="relative overflow-hidden bg-forest">
-      <div className="relative notch-card mx-auto grid max-w-7xl bg-ink gap-12  sm:px-8 pb-20 sm:py-28 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center">
+      <div className="relative notch-card mx-auto grid bg-ink gap-12  sm:px-8 pb-20 sm:py-28 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center">
         <Reveal className="relative">
           <img
             src={portrait}

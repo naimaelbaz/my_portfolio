@@ -1,6 +1,6 @@
 import { Download, Mail } from "lucide-react";
 import portrait from "@/assets/aboutMe.png";
-import { Reveal } from "./Reveal";
+import { Reveal } from "./Reveal"; 
 
 const facts = [
   { label: "Name", value: "Naima El Baz" },
@@ -12,7 +12,7 @@ const facts = [
 export function About() {
   return (
     <section id="about" className="relative overflow-hidden bg-forest">
-      <div className="relative notch-card mx-auto grid w-full gap-8 bg-ink px-5 py-14 sm:gap-12 sm:px-8 sm:py-28 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center min-[1871px]:max-w-7xl">
+      <div className="relative md:notch-card mx-auto grid w-full gap-8 bg-ink px-5 py-14 sm:gap-12 sm:px-8 sm:py-28 md:py-40 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center min-[1871px]:max-w-7xl">
         <Reveal className="relative">
           <img
             src={portrait}

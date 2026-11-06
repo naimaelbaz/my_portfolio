@@ -1,31 +1,31 @@
-import { ArrowDown, ArrowUpRight, Github, Linkedin, Twitter, MoveRight } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Github, Linkedin, Twitter, MoveRight } from "lucide-react";
 import portrait from "@/assets/portrait-hero.png";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-forest-deep to-forest pt-28 pb-40 sm:pb-52">
+    <section className="relative overflow-x-clip bg-gradient-to-b from-forest-deep to-forest pt-36 pb-40 sm:pt-50 sm:pb-52">
       <div className="relative mx-auto grid max-w-7xl gap-10 px-5 z-100 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:items-center">
         {/* left pills */}
-        <div className="flex flex-col items-start gap-1 bottom-8">
+        <div className="bottom-8 flex flex-col items-start gap-2 lg:-translate-y-48">
           {/* First Pill: Develop */}
-          <span className="animate-fade-in rounded-full bg-black px-5 py-3.5 text-xl font-bold text-white shadow-lg sm:text-2xl">
+          <span className="animate-fade-in rounded-full bg-black px-7 py-4 text-2xl font-bold text-white shadow-lg sm:px-8 sm:py-5 sm:text-3xl">
             Develop
           </span>
 
           {/* Second Pill: Arrow Icon + For real */}
           <span
-            className="animate-fade-in ml-6 flex items-center gap-3.5 rounded-full bg-black py-2 pl-2 pr-8 text-xl font-bold text-white shadow-lg sm:text-2xl"
+            className="animate-fade-in ml-6 flex items-center gap-4 rounded-full bg-black py-2.5 pl-2.5 pr-9 text-2xl font-bold text-white shadow-lg sm:text-3xl"
             style={{ animationDelay: "150ms" }}
           >
-            <span className="grid h-10 w-16 place-items-center rounded-full bg-[#5B5E4D] text-white">
-              <MoveRight className="h-5 w-5" />
+            <span className="grid h-12 w-20 place-items-center rounded-full bg-[#5B5E4D] text-white">
+              <MoveRight className="h-6 w-6" />
             </span>
             For real
           </span>
 
           {/* Third Pill: Solutions */}
           <span
-            className="animate-fade-in ml-2 rounded-full bg-black px-8 py-3.5 text-xl font-bold text-white shadow-lg sm:text-2xl"
+            className="animate-fade-in ml-2 rounded-full bg-black px-9 py-4 text-2xl font-bold text-white shadow-lg sm:px-10 sm:py-5 sm:text-3xl"
             style={{ animationDelay: "300ms" }}
           >
             Solutions
@@ -88,17 +88,17 @@ export function Hero() {
         </div>
 
         {/* right intro */}
-        <div className="max-w-md animate-fade-in lg:justify-self-end" style={{ animationDelay: "250ms" }}>
-          <p className="font-display text-2xl text-cream">
+        <div className="min-w-0 max-w-lg animate-fade-in lg:justify-self-end" style={{ animationDelay: "250ms" }}>
+          <p className="font-display text-3xl text-cream">
             Hello, <span className="text-copper">I&apos;m</span>
           </p>
-          <h1 className="mt-1 font-display text-4xl leading-none text-copper sm:text-5xl">
+          <h1 className="mt-1 font-display text-5xl leading-none text-copper sm:text-6xl lg:text-5xl 2xl:text-6xl">
             NAIMA EL BAZ
           </h1>
-          <p className="mt-4 font-display text-lg tracking-wide text-cream">
+          <p className="mt-4 font-display text-xl tracking-wide text-cream sm:text-2xl">
             Full-stack Developer
           </p>
-          <ul className="font-joan mt-3 space-y-2 text-sm leading-relaxed text-cream/70">
+          <ul className="font-joan mt-4 space-y-3 text-base leading-relaxed text-cream/70 sm:text-lg">
             <li>I design and build full-stack web products end-to-end — from clean, scalable code to interfaces people actually enjoy using.</li>
             <li>
               My focus is simple: fast load times, thoughtful UX, and details that hold up under real-world use. I'm currently growing my skills across the stack, one shipped project at a time.
@@ -117,9 +117,9 @@ export function Hero() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={label}
-                className="grid h-11 w-11 place-items-center rounded-full border border-cream/40 text-cream transition-all hover:scale-110 hover:border-copper hover:text-copper"
+                className="grid h-12 w-12 place-items-center rounded-full border border-cream/40 text-cream transition-all hover:scale-110 hover:border-copper hover:text-copper"
               >
-                <Icon className="h-5 w-5" />
+                <Icon className="h-6 w-6" />
               </a>
             ))}
           </div>
@@ -156,32 +156,26 @@ export function Hero() {
         </div>
         </a>
 
-        {/* NEW scroll down indicator aligned to the right */}
-        <a
-          href="#about"
-          aria-label="Scroll down to about section"
-          className="pointer-events-auto group absolute bottom-0 right-4 flex flex-col items-center transition-transform hover:translate-y-1"
-        >
-        {/* Top Connecting Line */}
-        <div className="h-9 w-0.5 bg-copper" />
-
-        {/* Pill with Vertical Text */}
-        <div className="flex items-center justify-center rounded-full bg-copper px-1.5 py-5 text-black">
-          <span
-            className="text-[11px] font-bold tracking-widest uppercase select-none"
-            style={{ writingMode: "vertical-rl" }}
-          >
-            SCROLL DOWN
-          </span>
-        </div>
-
-        {/* Bottom Connecting Line */}
-        <div className="h-8 w-0.5 bg-copper" />
-
-        {/* Arrow Down Icon */}
-        <ArrowDown className="h-5 w-5 text-copper -mt-1 transition-transform group-hover:translate-y-1" />
-        </a>
       </div>
+
+      <a
+        href="#about"
+        aria-label="Scroll down to about section"
+        className="group absolute bottom-4 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center text-copper transition-transform hover:translate-y-1"
+      >
+        <span className="relative flex h-10 w-6 justify-center rounded-full border-2 border-current shadow-[0_0_12px_1px_oklch(0.7_0.12_70/0.2)]">
+          <span className="mt-1.5 h-2 w-1 animate-pulse rounded-full bg-current" />
+        </span>
+        <span className="flex flex-col items-center">
+          {[0, 1, 2].map((step) => (
+            <ChevronDown
+              key={step}
+              className={`h-5 w-5 animate-bounce ${step === 0 ? "opacity-40" : step === 1 ? "opacity-70" : "opacity-100"}`}
+              style={{ animationDelay: `${step * 180}ms` }}
+            />
+          ))}
+        </span>
+      </a>
     </section>
   );
 }

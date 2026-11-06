@@ -7,7 +7,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="bg-clay py-20 sm:py-28">
-      <div className="mx-auto max-w-3xl px-5 sm:px-8">
+      <div className="mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
         <Reveal className="rounded-4xl bg-clay-deep/70 p-7 sm:p-12">
           <h2 className="text-center font-display text-3xl text-cream sm:text-4xl">
             CONTACT ME

@@ -61,7 +61,7 @@ function Ring({ label, value }: { label: string; value: number }) {
 export function Skills() {
   return (
     <section id="skills" className="relative overflow-hidden bg-forest py-20 sm:py-28">
-      <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="relative mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
         <p className="font-display text-sm tracking-widest text-copper">MY SKILLSET</p>
         <h2 className="mt-2 max-w-2xl font-display text-3xl leading-tight text-cream sm:text-4xl">
           Exploring the Technologies{" "}

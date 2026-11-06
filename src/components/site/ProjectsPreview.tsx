@@ -14,7 +14,7 @@ export function ProjectsPreview() {
 
   return (
     <section id="projects" className="relative overflow-hidden bg-ink py-20 sm:py-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-end gap-6 sm:flex sm:justify-between">
           <div className="min-w-0">
             <p className="flex items-center gap-2 font-display text-sm tracking-widest text-copper">

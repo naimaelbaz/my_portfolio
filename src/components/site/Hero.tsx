@@ -4,9 +4,9 @@ import portrait from "@/assets/portrait-hero.png";
 export function Hero() {
   return (
     <section className="relative overflow-x-clip bg-gradient-to-b from-forest-deep to-forest pt-36 pb-40 sm:pt-50 sm:pb-52">
-      <div className="relative mx-auto grid max-w-7xl gap-10 px-5 z-100 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:items-center">
+      <div className="relative mx-auto grid w-full max-w-[1700px] gap-10 px-5 z-100 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-x-14 xl:gap-x-20">
         {/* left pills */}
-        <div className="bottom-8 flex flex-col items-start gap-2 lg:-translate-y-48">
+        <div className="bottom-8 flex flex-col items-start gap-4 lg:-translate-y-48">
           {/* First Pill: Develop */}
           <span className="animate-fade-in rounded-full bg-black px-7 py-4 text-2xl font-bold text-white shadow-lg sm:px-8 sm:py-5 sm:text-3xl">
             Develop
@@ -33,7 +33,7 @@ export function Hero() {
         </div>
 
         {/* portrait with organic shape cluster */}
-        <div className="relative mx-auto flex w-full max-w-md items-center justify-center lg:max-w-lg">
+        <div className="relative mx-auto flex w-full max-w-md items-center justify-center lg:max-w-[640px]">
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
             {/* Black Blob - Subtle Vertical Float */}
             <div
@@ -88,7 +88,7 @@ export function Hero() {
         </div>
 
         {/* right intro */}
-        <div className="min-w-0 max-w-lg animate-fade-in lg:justify-self-end" style={{ animationDelay: "250ms" }}>
+        <div className="min-w-0 max-w-[480px] animate-fade-in lg:justify-self-end xl:translate-x-1" style={{ animationDelay: "250ms" }}>
           <p className="font-display text-3xl text-cream">
             Hello, <span className="text-copper">I&apos;m</span>
           </p>

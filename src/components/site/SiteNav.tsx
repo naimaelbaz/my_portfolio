@@ -18,12 +18,12 @@ export function SiteNav() {
 
   return (
     <header className="absolute inset-x-0 top-0 z-50">
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-7 sm:px-8">
+      <nav className="mx-auto flex w-full max-w-[1700px] items-center justify-between px-5 py-7 sm:px-8 lg:px-10">
         <Link to="/" className="flex items-center gap-2">
           <img src={logo} alt="Logo" className="h-auto w-36 shrink-0 object-contain sm:w-40" />
         </Link>
 
-        <ul className="hidden items-center gap-16 md:flex">
+        <ul className="hidden items-center gap-10 md:flex lg:gap-14">
           {links.map((l) => (
             <li key={l.label}>
               <Link

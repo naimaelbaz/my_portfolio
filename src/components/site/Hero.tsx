@@ -126,12 +126,13 @@ export function Hero() {
         </div>
       </div>
 
-      {/* NEW Circular Contact Me Button (Bottom Left) */}
-      <a
-        href="#contact"
-        aria-label="Contact Me"
-        className="group absolute bottom-8 left-6 z-20 flex h-28 w-28 items-center justify-center transition-transform hover:scale-105 sm:bottom-12 sm:left-12"
-      >
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 mx-auto w-full min-[1871px]:max-w-7xl">
+        {/* NEW Circular Contact Me Button (Bottom Left) */}
+        <a
+          href="#contact"
+          aria-label="Contact Me"
+          className="pointer-events-auto group absolute bottom-8 left-6 flex h-28 w-28 items-center justify-center transition-transform hover:scale-105 sm:bottom-12 sm:left-12"
+        >
         {/* Rotating Circular Text */}
         <svg
           viewBox="0 0 100 100"
@@ -153,14 +154,14 @@ export function Hero() {
         <div className="grid h-12 w-12 place-items-center rounded-full bg-black text-cream transition-transform group-hover:scale-110">
           <ArrowUpRight className="h-5 w-5 transition-transform group-hover:rotate-45" />
         </div>
-      </a>
+        </a>
 
-      {/* NEW scroll down indicator aligned to the right */}
-      <a
-        href="#about"
-        aria-label="Scroll down to about section"
-        className="group absolute bottom-0 right-4 z-20 flex flex-col items-center transition-transform hover:translate-y-1"
-      >
+        {/* NEW scroll down indicator aligned to the right */}
+        <a
+          href="#about"
+          aria-label="Scroll down to about section"
+          className="pointer-events-auto group absolute bottom-0 right-4 flex flex-col items-center transition-transform hover:translate-y-1"
+        >
         {/* Top Connecting Line */}
         <div className="h-9 w-0.5 bg-copper" />
 
@@ -179,7 +180,8 @@ export function Hero() {
 
         {/* Arrow Down Icon */}
         <ArrowDown className="h-5 w-5 text-copper -mt-1 transition-transform group-hover:translate-y-1" />
-      </a>
+        </a>
+      </div>
     </section>
   );
 }

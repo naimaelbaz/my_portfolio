@@ -29,13 +29,13 @@ export function Hero() {
           </span>
         </div>
 
-        <div className="order-1 mx-auto flex w-full max-w-[260px] items-center justify-center sm:max-w-[340px] md:max-w-[420px] lg:max-w-[520px] xl:max-w-[620px] lg:order-2">
+        <div className="order-1 mx-auto flex w-full max-w-[300px] items-center justify-center sm:max-w-[380px] md:max-w-[460px] lg:max-w-[620px] xl:max-w-[700px] lg:order-2">
           <img
             src={portrait}
             alt="Naima El Baz, full-stack developer"
             width={950}
             height={115}
-            className="relative z-10 h-auto w-full max-h-[380px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[480px] md:max-h-[560px] lg:max-h-[640px] xl:max-h-[720px]"
+            className="relative z-10 h-auto w-full max-h-[420px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[520px] md:max-h-[620px] lg:max-h-[720px] xl:max-h-[820px]"
           />
         </div>
 

@@ -69,9 +69,6 @@ export function About() {
         </Reveal>
       </div>
 
-      <p className="watermark pointer-events-none absolute bottom-2 left-2 text-6xl sm:text-8xl lg:text-[7rem]">
-        skills
-      </p>
     </section>
   );
 }

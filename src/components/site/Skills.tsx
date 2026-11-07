@@ -85,7 +85,7 @@ function SkillMarquee({ items, direction = 'left', speed = 28 }) {
 
 export function Skills() {
   return (
-    <section id="skills" className="relative overflow-hidden bg-forest py-8 sm:py-12">
+    <section id="skills" className="relative overflow-hidden bg-forest-soft py-8 sm:py-12">
       <div className="relative mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
         <div className="w-full">
           <div className="flex justify-start">

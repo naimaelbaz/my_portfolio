@@ -2,7 +2,7 @@ import { Github, Linkedin, Twitter } from "lucide-react";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-ink py-10">
+    <footer className="bg-clay-deep py-10">
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:px-8">
         <p className="min-w-0 truncate text-xs text-cream/60">
           © {new Date().getFullYear()} Naima El Baz — Full-stack Developer

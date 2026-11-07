@@ -11,7 +11,7 @@ const facts = [
 
 export function About() {
   return (
-    <section id="about" className="relative overflow-hidden bg-forest">
+    <section id="about" className="relative overflow-hidden  bg-gradient-to-b from-forest to-forest-soft">
       <div className="relative md:notch-card mx-auto grid w-full max-w-[1700px] gap-10 bg-ink px-5 py-14 sm:gap-12 sm:px-8 sm:py-28 md:py-40 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center lg:px-8">
         <Reveal className="relative">
           <img

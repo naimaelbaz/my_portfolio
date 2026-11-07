@@ -23,7 +23,7 @@ export function Services() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden bg-clay-deep py-20 sm:py-28"
+      className="relative overflow-hidden  bg-gradient-to-b from-copper to-clay py-20 sm:py-28"
     >
       <div className="relative mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
         <p className="font-display text-sm tracking-widest text-copper-soft">

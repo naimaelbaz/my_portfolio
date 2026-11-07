@@ -131,7 +131,7 @@ export function Hero() {
         <a
           href="#contact"
           aria-label="Contact Me"
-          className="pointer-events-auto group absolute bottom-8 left-6 flex h-28 w-28 items-center justify-center transition-transform hover:scale-105 sm:bottom-12 sm:left-12"
+          className="pointer-events-auto group absolute bottom-24 left-6 flex h-32 w-32 items-center justify-center transition-transform hover:scale-105 sm:bottom-28 sm:left-12 sm:h-36 sm:w-36"
         >
         {/* Rotating Circular Text */}
         <svg
@@ -151,8 +151,8 @@ export function Hero() {
         </svg>
 
         {/* Center Black Circle with Arrow */}
-        <div className="grid h-12 w-12 place-items-center rounded-full bg-black text-cream transition-transform group-hover:scale-110">
-          <ArrowUpRight className="h-5 w-5 transition-transform group-hover:rotate-45" />
+        <div className="grid h-14 w-14 place-items-center rounded-full bg-black text-cream transition-transform group-hover:scale-110 sm:h-16 sm:w-16">
+          <ArrowUpRight className="h-5 w-5 transition-transform group-hover:rotate-45 sm:h-6 sm:w-6" />
         </div>
         </a>
 

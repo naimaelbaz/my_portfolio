@@ -3,109 +3,60 @@ import portrait from "@/assets/portrait-hero.png";
 
 export function Hero() {
   return (
-    <section className="relative overflow-x-clip bg-gradient-to-b from-forest-deep to-forest pt-36 pb-40 sm:pt-50 sm:pb-52">
-      <div className="relative mx-auto grid w-full max-w-[1700px] gap-10 px-5 z-100 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-x-14 xl:gap-x-20">
+    <section className="relative overflow-x-clip bg-gradient-to-b from-forest-deep to-forest pt-24 pb-28 sm:pt-32 sm:pb-36 lg:pt-36 lg:pb-40">
+      <div className="relative z-10 mx-auto grid w-full max-w-[1700px] gap-8 px-4 sm:gap-10 sm:px-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.2fr)_minmax(0,0.9fr)] lg:items-center lg:gap-x-8 xl:gap-x-12">
         {/* left pills */}
-        <div className="bottom-8 flex flex-col items-start gap-4 lg:-translate-y-48">
-          {/* First Pill: Develop */}
-          <span className="animate-fade-in rounded-full bg-black px-7 py-4 text-2xl font-bold text-white shadow-lg sm:px-8 sm:py-5 sm:text-3xl">
+        <div className="order-2 flex flex-col items-start gap-3 sm:gap-4 lg:order-1 lg:-translate-y-16 xl:-translate-y-20">
+          <span className="animate-fade-in rounded-full bg-black px-5 py-2.5 text-lg font-bold text-white shadow-lg sm:px-6 sm:py-3 sm:text-2xl lg:px-7 lg:py-4 lg:text-[clamp(1.5rem,2vw,2.4rem)]">
             Develop
           </span>
 
-          {/* Second Pill: Arrow Icon + For real */}
           <span
-            className="animate-fade-in ml-6 flex items-center gap-4 rounded-full bg-black py-2.5 pl-2.5 pr-9 text-2xl font-bold text-white shadow-lg sm:text-3xl"
+            className="animate-fade-in ml-3 flex items-center gap-3 rounded-full bg-black py-2 pl-2 pr-5 text-lg font-bold text-white shadow-lg sm:ml-5 sm:gap-4 sm:pr-7 sm:text-2xl lg:ml-6 lg:gap-4 lg:pr-8 lg:text-[clamp(1.5rem,2vw,2.4rem)]"
             style={{ animationDelay: "150ms" }}
           >
-            <span className="grid h-12 w-20 place-items-center rounded-full bg-[#5B5E4D] text-white">
-              <MoveRight className="h-6 w-6" />
+            <span className="grid h-10 w-16 place-items-center rounded-full bg-[#5B5E4D] text-white sm:h-12 sm:w-20 lg:h-12 lg:w-20">
+              <MoveRight className="h-5 w-5 sm:h-6 sm:w-6" />
             </span>
             For real
           </span>
 
-          {/* Third Pill: Solutions */}
           <span
-            className="animate-fade-in ml-2 rounded-full bg-black px-9 py-4 text-2xl font-bold text-white shadow-lg sm:px-10 sm:py-5 sm:text-3xl"
+            className="animate-fade-in ml-1 rounded-full bg-black px-6 py-2.5 text-lg font-bold text-white shadow-lg sm:px-8 sm:py-3 sm:text-2xl lg:px-9 lg:py-4 lg:text-[clamp(1.5rem,2vw,2.4rem)]"
             style={{ animationDelay: "300ms" }}
           >
             Solutions
           </span>
         </div>
 
-        {/* portrait with organic shape cluster */}
-        <div className="relative mx-auto flex w-full max-w-md items-center justify-center lg:max-w-[640px]">
-          <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-            {/* Black Blob - Subtle Vertical Float */}
-            <div
-              style={{
-                animation: "floatY 5s ease-in-out infinite",
-              }}
-              className="absolute bottom-14 right-1 h-72 w-80 rounded-[20%_90%_50%_50%/20%_80%_30%_40%] bg-[#000000]/64 border-2 border-[#4D2C15] sm:h-72 sm:w-72 lg:h-90 lg:w-92"
-            />
-
-            {/* Brown Blob - Subtle Horizontal Float */}
-            <div
-              style={{
-                animation: "floatX 6.5s ease-in-out infinite",
-              }}
-              className="absolute bottom-14 right-62 h-72 w-72 rounded-[50%_50%_50%_50%/60%_50%_50%_40%] bg-[#825937]/59 border-2 border-[#032429] sm:h-72 sm:w-72 lg:h-88 lg:w-88"
-            />
-
-            {/* Green Blob - Subtle Diagonal Float */}
-            <div
-              style={{
-                animation: "floatDiag 5.8s ease-in-out infinite",
-              }}
-              className="absolute -top-6 -left-1 h-72 w-72 rounded-[40%_60%_70%_30%/50%_60%_40%_50%] bg-[#37453B]/80 border-2 border-[#825937] sm:h-80 sm:w-80 lg:h-96 lg:w-96"
-            />
-
-            {/* Inline Keyframe Definitions (Renders pure CSS keyframes directly into DOM) */}
-            <style>{`
-      @keyframes floatY {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-5px); }
-      }
-      @keyframes floatX {
-        0%, 100% { transform: translateX(0px); }
-        50% { transform: translateY(5px); }
-      }
-      @keyframes floatDiag {
-        0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translateX(4px); }
-      }
-    `}</style>
-          </div>
-
-
-          {/* PORTRAIT IMAGE */}
+        <div className="order-1 mx-auto flex w-full max-w-[260px] items-center justify-center sm:max-w-[340px] md:max-w-[420px] lg:max-w-[520px] xl:max-w-[620px] lg:order-2">
           <img
             src={portrait}
             alt="Naima El Baz, full-stack developer"
             width={950}
             height={115}
-            className="relative z-10 mx-auto h-[400px] sm:h-[500px] lg:h-[600px] w-auto animate-[scale-in_0.7s_ease-out] drop-shadow-2xl object-contain"
+            className="relative z-10 h-auto w-full max-h-[380px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[480px] md:max-h-[560px] lg:max-h-[640px] xl:max-h-[720px]"
           />
         </div>
 
-        {/* right intro */}
-        <div className="min-w-0 max-w-[480px] animate-fade-in lg:justify-self-end xl:translate-x-1" style={{ animationDelay: "250ms" }}>
-          <p className="font-display text-3xl text-cream">
+        <div className="order-3 min-w-0 max-w-[480px] animate-fade-in lg:order-3 lg:justify-self-end xl:translate-x-1" style={{ animationDelay: "250ms" }}>
+          <p className="font-display text-[clamp(1.5rem,3vw,2.5rem)] leading-none text-cream">
             Hello, <span className="text-copper">I&apos;m</span>
           </p>
-          <h1 className="mt-1 font-display text-5xl leading-none text-copper sm:text-6xl lg:text-5xl 2xl:text-6xl">
+          <h1 className="mt-1 font-display text-[clamp(2.4rem,5vw,5rem)] leading-none text-copper">
             NAIMA EL BAZ
           </h1>
-          <p className="mt-4 font-display text-xl tracking-wide text-cream sm:text-2xl">
+          <p className="mt-3 font-display text-[clamp(1.1rem,2vw,2rem)] tracking-wide text-cream">
             Full-stack Developer
           </p>
-          <ul className="font-joan mt-4 space-y-3 text-base leading-relaxed text-cream/70 sm:text-lg">
+          <ul className="font-joan mt-4 space-y-2 text-sm leading-relaxed text-cream/70 sm:text-base lg:text-lg">
             <li>I design and build full-stack web products end-to-end — from clean, scalable code to interfaces people actually enjoy using.</li>
             <li>
-              My focus is simple: fast load times, thoughtful UX, and details that hold up under real-world use. I'm currently growing my skills across the stack, one shipped project at a time.
+              My focus is simple: fast load times, thoughtful UX, and details that hold up under real-world use. I&apos;m currently growing my skills across the stack, one shipped project at a time.
             </li>
           </ul>
 
-          <div className="mt-8 flex items-center gap-4">
+          <div className="mt-6 flex items-center gap-4 sm:mt-8">
             {[
               { Icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
               { Icon: Github, href: "https://github.com", label: "GitHub" },
@@ -117,9 +68,9 @@ export function Hero() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={label}
-                className="grid h-12 w-12 place-items-center rounded-full border border-cream/40 text-cream transition-all hover:scale-110 hover:border-copper hover:text-copper"
+                className="grid h-11 w-11 place-items-center rounded-full border border-cream/40 text-cream transition-all hover:scale-110 hover:border-copper hover:text-copper sm:h-12 sm:w-12"
               >
-                <Icon className="h-6 w-6" />
+                <Icon className="h-5 w-5 sm:h-6 sm:w-6" />
               </a>
             ))}
           </div>

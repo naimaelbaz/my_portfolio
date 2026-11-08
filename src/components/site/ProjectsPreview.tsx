@@ -49,9 +49,9 @@ export function ProjectsPreview() {
     >
       <div className="relative mx-auto w-full max-w-[1700px]">
         {/* Header: sits inside the top-left notch of the shape on md+ */}
-        <div className="relative z-10 px-5 pb-6 sm:px-8 md:relative md:left-0 md:top-35 md:w-[32%] md:pb-0">
+        <div className="relative z-10 px-5 pb-6 sm:px-8 md:relative md:left-0 md:top-25 md:w-[32%] md:pb-0">
           <div className="flex justify-start">
-            <p className="flex items-center gap-1.5 font-display text-[1.1rem] font-medium tracking-[0.14em] text-cream leading-none">
+            <p className="flex items-center gap-1.5 font-display text-[1.1rem] font-medium leading-none tracking-[0.14em] text-cream">
               <svg
                 aria-hidden="true"
                 viewBox="0 0 70 30"
@@ -68,10 +68,10 @@ export function ProjectsPreview() {
           </h2>
         </div>
 
-        {/* Masked card */}
-      <div className="relative md:projects-card mx-auto flex min-h-[820px] w-full max-w-[1700px] flex-col justify-start bg-ink lg:min-h-[940px]">
+        {/* Masked card: fixed height from md up so the mask never changes height */}
+        <div className="relative md:projects-card mx-auto flex  w-full max-w-[1700px] flex-col justify-start bg-ink md:h-[820px] lg:h-[880px]">
           {/* Description pill in the top-right raised area */}
-          <p className="absolute left-[60%] right-6 top-20 hidden rounded-full border border-cream/15 bg-forest-soft px-5 py-2.5 text-center text-xs leading-snug text-cream/80 md:block lg:text-base">
+          <p className="absolute left-[60%] right-6 top-10 hidden rounded-full border border-cream/15 bg-forest-soft px-5 py-2.5 text-center text-xs leading-snug text-cream/80 md:block lg:text-base">
             A collection of projects showcasing my skills across different technologies and
             domains.
           </p>
@@ -80,7 +80,7 @@ export function ProjectsPreview() {
           <div
             ref={trackRef}
             onScroll={updateActive}
-            className="relative mt-45 flex snap-x snap-mandatory items-center gap-6 overflow-x-auto px-[calc(50%-var(--card-w)/2)] pb-6 pt-2 [--card-w:78vw] [scrollbar-width:none] sm:[--card-w:46vw] lg:[--card-w:min(32vw,520px)] [&::-webkit-scrollbar]:hidden"
+            className="relative mt-45 flex snap-x snap-mandatory items-center gap-6 overflow-x-auto px-[calc(50%-var(--card-w)/2)] pb-6 pt-2 [--card-w:70vw] [scrollbar-width:none] sm:[--card-w:40vw] lg:[--card-w:min(32vw,520px)] [&::-webkit-scrollbar]:hidden"
           >
             {projects.map((p, i) => {
               const isActive = i === active;
@@ -127,7 +127,7 @@ export function ProjectsPreview() {
           </div>
 
           {/* Scroll hint: right under the cards */}
-          <div className="mt-4 flex items-center justify-center  md:relative md:top-10">
+          <div className="mt-4 flex items-center justify-center md:relative md:top-10">
             <button
               type="button"
               aria-label="Previous project"
@@ -137,7 +137,7 @@ export function ProjectsPreview() {
               <ChevronLeft className="-mr-2 h-6 w-6" />
               <span className="hidden w-8 border-t border-dashed border-current sm:block" />
             </button>
-            <span className="whitespace-nowrap rounded-full bg-forest-soft/60 px-6 py-2 text-[16px]  tracking-widest text-cream/80">
+            <span className="whitespace-nowrap rounded-full bg-forest-soft/60 px-6 py-2 text-[16px] tracking-widest text-cream/80">
               SCROLL LEFT OR RIGHT
             </span>
             <button

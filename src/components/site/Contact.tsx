@@ -8,10 +8,11 @@ export function Contact() {
   return (
     <section id="contact" className="bg-gradient-to-b from-clay to-clay-deep py-20 sm:py-28">
       <div className="mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
-        <Reveal className="rounded-4xl bg-clay-deep/70 p-7 sm:p-12">
-          <h2 className="text-center font-display text-3xl text-cream sm:text-4xl">
+        {/* <Reveal className="rounded-4xl bg-clay-deep/70 p-7 sm:p-12"> */}
+          <h2 className="text-center md:relative md:top-10 font-display text-3xl text-black sm:text-4xl">
             CONTACT ME
           </h2>
+        <Reveal className="rounded-4xl bg-clay-deep/70 p-7 sm:p-12 md:contactme-card md:rounded-none md:px-[6cqw] md:pb-[5cqw] md:pt-[9cqw]">
 
           <form
             className="mt-9 space-y-4"

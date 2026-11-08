@@ -158,3 +158,13 @@
   mask-repeat: no-repeat;
   width: 100%;
 }
+
+@utility contactme-card {
+  -webkit-mask-image: url('/contactme-card.svg');
+  mask-image: url('/contactme-card.svg');
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  width: 100%;
+}

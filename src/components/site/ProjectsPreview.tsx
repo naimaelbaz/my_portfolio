@@ -51,7 +51,7 @@ export function ProjectsPreview() {
       <div className="@container relative mx-auto w-full max-w-[1700px]">
         {/* Header: inside the top-left notch on md+, normal flow on mobile */}
         <div className="relative z-10 px-5 pb-6 pt-8 sm:px-8 md:absolute md:left-[max(1rem,2cqw)] md:top-[max(0.75rem,1.5cqw)] md:p-0">
-          <div className="flex justify-start">
+          <div className="flex justify-start pb-3.5">
             <p className="flex items-center gap-1.5 font-display text-[length:clamp(0.8rem,1.2cqw,1.1rem)] font-medium leading-none tracking-[0.14em] text-cream">
               <svg
                 aria-hidden="true"
@@ -61,10 +61,10 @@ export function ProjectsPreview() {
                 <path d="M4 15h56" strokeLinecap="round" />
                 <path d="M48 5l18 10-18 10" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
-              <span className="inline-block leading-none">My Skillset</span>
+              <span className="inline-block leading-none">My Projects</span>
             </p>
           </div>
-          <h2 className="mt-2 whitespace-nowrap font-display text-[length:clamp(1.5rem,3cqw,2.5rem)] leading-tight text-cream">
+          <h2 className="mt-2 pl-6 font-display text-3xl text-cream sm:text-4xl">
             My Latest <span className="text-forest-deep">Projects</span>
           </h2>
         </div>

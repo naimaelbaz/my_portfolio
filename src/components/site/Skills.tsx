@@ -88,7 +88,7 @@ export function Skills() {
     <section id="skills" className="relative overflow-hidden bg-forest-soft py-8 sm:py-12">
       <div className="relative mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
         <div className="w-full">
-          <div className="flex justify-start">
+          <div className="flex justify-start pb-5">
             <p className="flex items-center gap-1.5 font-display text-[1.1rem] font-medium tracking-[0.14em] text-cream leading-none">
               <svg
                 aria-hidden="true"

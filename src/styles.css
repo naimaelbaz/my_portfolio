@@ -156,7 +156,5 @@
   mask-size: 100% 100%;
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
-  width: min(100%, 1760px);
-  max-width: 1760px;
-  min-height: clamp(720px, 42vw, 940px);
+  width: 100%;
 }

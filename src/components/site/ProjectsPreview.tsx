@@ -45,23 +45,33 @@ export function ProjectsPreview() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden bg-gradient-to-b from-forest-soft to-copper py-16 sm:py-24"
+      className="relative overflow-hidden bg-gradient-to-b from-forest-soft to-copper"
     >
       <div className="relative mx-auto w-full max-w-[1700px]">
         {/* Header: sits inside the top-left notch of the shape on md+ */}
-        <div className="relative z-10 px-5 pb-6 sm:px-8 md:absolute md:left-0 md:top-0 md:w-[32%] md:pb-0">
-          <p className="flex items-center gap-2 font-display text-sm tracking-widest text-copper">
-            <ArrowRight className="h-4 w-4 shrink-0" /> MY PORTFOLIO
-          </p>
+        <div className="relative z-10 px-5 pb-6 sm:px-8 md:relative md:left-0 md:top-35 md:w-[32%] md:pb-0">
+          <div className="flex justify-start">
+            <p className="flex items-center gap-1.5 font-display text-[1.1rem] font-medium tracking-[0.14em] text-cream leading-none">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 70 30"
+                className="h-[1.1rem] w-12 shrink-0 fill-none stroke-forest-deep stroke-[4]"
+              >
+                <path d="M4 15h56" strokeLinecap="round" />
+                <path d="M48 5l18 10-18 10" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+              <span className="inline-block leading-none">My Skillset</span>
+            </p>
+          </div>
           <h2 className="mt-2 font-display text-3xl text-cream sm:text-4xl">
-            My Latest <span className="text-sage">Projects</span>
+            My Latest <span className="text-forest-deep">Projects</span>
           </h2>
         </div>
 
         {/* Masked card */}
-        <div className="md:projects-card relative mx-auto flex min-h-[820px] w-full max-w-[1700px] flex-col justify-start bg-ink px-5 py-7 sm:px-8 sm:py-9 lg:min-h-[940px] lg:px-8 lg:py-10">
+      <div className="relative md:projects-card mx-auto flex min-h-[820px] w-full max-w-[1700px] flex-col justify-start bg-ink lg:min-h-[940px]">
           {/* Description pill in the top-right raised area */}
-          <p className="absolute left-[36%] right-6 top-5 hidden rounded-full border border-cream/15 bg-forest-soft/25 px-5 py-2.5 text-center text-xs leading-snug text-cream/80 md:block lg:text-sm">
+          <p className="absolute left-[60%] right-6 top-20 hidden rounded-full border border-cream/15 bg-forest-soft px-5 py-2.5 text-center text-xs leading-snug text-cream/80 md:block lg:text-base">
             A collection of projects showcasing my skills across different technologies and
             domains.
           </p>
@@ -70,7 +80,7 @@ export function ProjectsPreview() {
           <div
             ref={trackRef}
             onScroll={updateActive}
-            className="relative mt-12 flex snap-x snap-mandatory items-center gap-6 overflow-x-auto px-[calc(50%-var(--card-w)/2)] pb-6 pt-2 [--card-w:78vw] [scrollbar-width:none] sm:[--card-w:46vw] lg:[--card-w:min(32vw,520px)] [&::-webkit-scrollbar]:hidden"
+            className="relative mt-45 flex snap-x snap-mandatory items-center gap-6 overflow-x-auto px-[calc(50%-var(--card-w)/2)] pb-6 pt-2 [--card-w:78vw] [scrollbar-width:none] sm:[--card-w:46vw] lg:[--card-w:min(32vw,520px)] [&::-webkit-scrollbar]:hidden"
           >
             {projects.map((p, i) => {
               const isActive = i === active;
@@ -95,7 +105,7 @@ export function ProjectsPreview() {
                     loading="lazy"
                     width={1280}
                     height={800}
-                    className="aspect-[16/10] w-full rounded-2xl bg-black object-cover"
+                    className="aspect-[16/12] w-full rounded-2xl bg-black object-cover"
                   />
                   <div className="flex flex-1 flex-col px-2 pb-1 pt-5">
                     <h3 className="font-display text-2xl text-cream">{p.title}</h3>
@@ -117,17 +127,17 @@ export function ProjectsPreview() {
           </div>
 
           {/* Scroll hint: right under the cards */}
-          <div className="mt-4 flex items-center justify-center gap-3">
+          <div className="mt-4 flex items-center justify-center  md:relative md:top-10">
             <button
               type="button"
               aria-label="Previous project"
               onClick={() => goTo(active - 1)}
               className="flex items-center text-cream/70 transition-colors hover:text-copper"
             >
-              <ChevronLeft className="-mr-1 h-4 w-4" />
+              <ChevronLeft className="-mr-2 h-6 w-6" />
               <span className="hidden w-8 border-t border-dashed border-current sm:block" />
             </button>
-            <span className="whitespace-nowrap rounded-full bg-forest-soft/60 px-6 py-2 text-[11px] tracking-widest text-cream/80">
+            <span className="whitespace-nowrap rounded-full bg-forest-soft/60 px-6 py-2 text-[16px]  tracking-widest text-cream/80">
               SCROLL LEFT OR RIGHT
             </span>
             <button
@@ -137,7 +147,7 @@ export function ProjectsPreview() {
               className="flex items-center text-cream/70 transition-colors hover:text-copper"
             >
               <span className="hidden w-8 border-t border-dashed border-current sm:block" />
-              <ChevronRight className="-ml-1 h-4 w-4" />
+              <ChevronRight className="-ml-2 h-6 w-6" />
             </button>
           </div>
         </div>

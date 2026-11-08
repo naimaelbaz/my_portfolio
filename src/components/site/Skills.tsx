@@ -93,7 +93,7 @@ export function Skills() {
               <svg
                 aria-hidden="true"
                 viewBox="0 0 80 30"
-                className="h-[1.1rem] w-12 shrink-0 fill-none stroke-copper stroke-[3]"
+                className="h-[1.1rem] w-12 shrink-0 fill-none stroke-copper stroke-[4]"
               >
                 <path d="M4 15h56" strokeLinecap="round" />
                 <path d="M48 5l18 10-18 10" strokeLinecap="round" strokeLinejoin="round" />

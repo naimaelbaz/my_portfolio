@@ -6,23 +6,23 @@ export function Hero() {
     <section className="relative overflow-x-clip bg-gradient-to-b from-forest-deep to-forest pt-24 pb-28 sm:pt-32 sm:pb-36 lg:pt-36 lg:pb-40">
       <div className="relative z-10 mx-auto grid w-full max-w-[1700px] gap-8 px-4 sm:gap-10 sm:px-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.2fr)_minmax(0,0.9fr)] lg:items-center lg:gap-x-8 xl:gap-x-12">
         {/* left pills */}
-        <div className="order-2 flex flex-col items-start gap-3 sm:gap-4 lg:order-1 lg:-translate-y-16 xl:-translate-y-20">
-          <span className="animate-fade-in rounded-full bg-black px-5 py-2.5 text-lg font-bold text-white shadow-lg sm:px-6 sm:py-3 sm:text-2xl lg:px-7 lg:py-4 lg:text-[clamp(1.5rem,2vw,2.4rem)]">
+        <div className="order-2 flex flex-col items-start gap-3 sm:gap-4 lg:order-1 lg:-translate-y-16 lg:gap-[0.4vw] xl:-translate-y-20">
+          <span className="animate-fade-in rounded-full bg-black px-5 py-2.5 text-lg font-bold text-white shadow-lg sm:px-6 sm:py-3 sm:text-2xl lg:flex lg:h-[clamp(4rem,4.84vw,5.5rem)] lg:w-[clamp(11rem,13.8vw,15rem)] lg:items-center lg:justify-center lg:px-0 lg:py-0 lg:text-[clamp(1.75rem,2.1vw,2.6rem)]">
             Develop
           </span>
 
           <span
-            className="animate-fade-in ml-3 flex items-center gap-3 rounded-full bg-black py-2 pl-2 pr-5 text-lg font-bold text-white shadow-lg sm:ml-5 sm:gap-4 sm:pr-7 sm:text-2xl lg:ml-6 lg:gap-4 lg:pr-8 lg:text-[clamp(1.5rem,2vw,2.4rem)]"
+            className="animate-fade-in ml-3 flex items-center gap-3 rounded-full bg-black py-2 pl-2 pr-5 text-lg font-bold text-white shadow-lg sm:ml-5 sm:gap-4 sm:pr-7 sm:text-2xl lg:ml-[1.5vw] lg:h-[clamp(4rem,4.84vw,5.5rem)] lg:w-[clamp(15rem,20vw,22rem)] lg:gap-[1.3vw] lg:py-0 lg:pl-[1.5vw] lg:pr-0 lg:text-[clamp(1.75rem,2.1vw,2.6rem)]"
             style={{ animationDelay: "150ms" }}
           >
-            <span className="grid h-10 w-16 place-items-center rounded-full bg-[#5B5E4D] text-white sm:h-12 sm:w-20 lg:h-12 lg:w-20">
-              <MoveRight className="h-5 w-5 sm:h-6 sm:w-6" />
+            <span className="grid h-10 w-16 place-items-center rounded-full bg-[#5B5E4D] text-white sm:h-12 sm:w-20 lg:h-[clamp(2rem,2.4vw,2.8rem)] lg:w-[clamp(4.5rem,6.5vw,7.5rem)]">
+              <MoveRight className="h-5 w-5 sm:h-6 sm:w-6 lg:h-[clamp(1.25rem,1.8vw,2rem)] lg:w-[clamp(1.25rem,1.8vw,2rem)]" />
             </span>
             For real
           </span>
 
           <span
-            className="animate-fade-in ml-1 rounded-full bg-black px-6 py-2.5 text-lg font-bold text-white shadow-lg sm:px-8 sm:py-3 sm:text-2xl lg:px-9 lg:py-4 lg:text-[clamp(1.5rem,2vw,2.4rem)]"
+            className="animate-fade-in ml-1 rounded-full bg-black px-6 py-2.5 text-lg font-bold text-white shadow-lg sm:px-8 sm:py-3 sm:text-2xl lg:ml-0 lg:flex lg:h-[clamp(4rem,4.84vw,5.5rem)] lg:w-[clamp(12.5rem,16.3vw,18rem)] lg:items-center lg:justify-center lg:px-0 lg:py-0 lg:text-[clamp(1.75rem,2.1vw,2.6rem)]"
             style={{ animationDelay: "300ms" }}
           >
             Solutions
@@ -84,27 +84,27 @@ export function Hero() {
           aria-label="Contact Me"
           className="pointer-events-auto group absolute bottom-24 left-6 flex h-32 w-32 items-center justify-center transition-transform hover:scale-105 sm:bottom-28 sm:left-12 sm:h-36 sm:w-36"
         >
-        {/* Rotating Circular Text */}
-        <svg
-          viewBox="0 0 100 100"
-          className="absolute inset-0 h-full w-full animate-[spin_12s_linear_infinite] fill-black"
-        >
-          <path
-            id="textPath"
-            d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
-            fill="none"
-          />
-          <text className="text-[12px] font-bold tracking-[0.22em] uppercase">
-            <textPath href="#textPath" startOffset="0%">
-              • CONTACT ME • CONTACT ME
-            </textPath>
-          </text>
-        </svg>
+          {/* Rotating Circular Text */}
+          <svg
+            viewBox="0 0 100 100"
+            className="absolute inset-0 h-full w-full animate-[spin_12s_linear_infinite] fill-black"
+          >
+            <path
+              id="textPath"
+              d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
+              fill="none"
+            />
+            <text className="text-[12px] font-bold tracking-[0.22em] uppercase">
+              <textPath href="#textPath" startOffset="0%">
+                • CONTACT ME • CONTACT ME
+              </textPath>
+            </text>
+          </svg>
 
-        {/* Center Black Circle with Arrow */}
-        <div className="grid h-14 w-14 place-items-center rounded-full bg-black text-cream transition-transform group-hover:scale-110 sm:h-16 sm:w-16">
-          <ArrowUpRight className="h-5 w-5 transition-transform group-hover:rotate-45 sm:h-6 sm:w-6" />
-        </div>
+          {/* Center Black Circle with Arrow */}
+          <div className="grid h-14 w-14 place-items-center rounded-full bg-black text-cream transition-transform group-hover:scale-110 sm:h-16 sm:w-16">
+            <ArrowUpRight className="h-5 w-5 transition-transform group-hover:rotate-45 sm:h-6 sm:w-6" />
+          </div>
         </a>
 
       </div>

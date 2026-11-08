@@ -29,15 +29,15 @@ export function Hero() {
           </span>
         </div>
 
-        <div className="order-1 mx-auto flex w-full max-w-[300px] items-center justify-center sm:max-w-[380px] md:max-w-[460px] lg:max-w-[620px] xl:max-w-[700px] lg:order-2">
-          <img
-            src={portrait}
-            alt="Naima El Baz, full-stack developer"
-            width={950}
-            height={115}
-            className="relative z-10 h-auto w-full max-h-[420px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[520px] md:max-h-[620px] lg:max-h-[720px] xl:max-h-[820px]"
-          />
-        </div>
+        <div className="order-1 mx-auto flex w-full max-w-[300px] items-center justify-center sm:max-w-[380px] md:max-w-[460px] lg:max-w-[820px] xl:max-w-[960px] lg:order-2">
+  <img
+    src={portrait}
+    alt="Naima El Baz, full-stack developer"
+    width={950}
+    height={115}
+    className="relative z-10 h-auto w-full max-h-[420px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[520px] md:max-h-[620px] lg:max-h-[900px] xl:max-h-[1050px]"
+  />
+</div>
 
         <div className="order-3 min-w-0 max-w-[480px] animate-fade-in lg:order-3 lg:justify-self-end xl:translate-x-1" style={{ animationDelay: "250ms" }}>
           <p className="font-display text-[clamp(1.5rem,3vw,2.5rem)] leading-none text-cream">

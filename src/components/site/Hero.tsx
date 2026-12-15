@@ -1,4 +1,4 @@
-import { ArrowUpRight, ChevronDown, Github, Linkedin, Twitter, MoveRight } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Github, Linkedin, Mail, MoveRight } from "lucide-react";
 import portrait from "@/assets/portrait-hero.png";
 
 export function Hero() {
@@ -29,15 +29,15 @@ export function Hero() {
           </span>
         </div>
 
-        <div className="order-1 mx-auto flex w-full max-w-[300px] items-center justify-center sm:max-w-[380px] md:max-w-[460px] lg:max-w-[820px] xl:max-w-[960px] lg:order-2">
-  <img
-    src={portrait}
-    alt="Naima El Baz, full-stack developer"
-    width={950}
-    height={115}
-    className="relative z-10 h-auto w-full max-h-[420px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[520px] md:max-h-[620px] lg:max-h-[900px] xl:max-h-[1050px]"
-  />
-</div>
+        <div className="order-1 mx-auto flex w-full max-w-[300px] items-center justify-center sm:max-w-[380px] md:max-w-[460px] lg:max-w-[820px] lg:order-2 xl:max-w-[960px]">
+          <img
+            src={portrait}
+            alt="Naima El Baz, full-stack developer"
+            width={950}
+            height={1150}
+            className="relative z-10 h-auto w-full max-h-[420px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[520px] md:max-h-[620px] lg:max-h-[900px] xl:max-h-[1050px]"
+          />
+        </div>
 
         <div className="order-3 min-w-0 max-w-[480px] animate-fade-in lg:order-3 lg:justify-self-end xl:translate-x-1" style={{ animationDelay: "250ms" }}>
           <p className="font-display text-[clamp(1.5rem,3vw,2.5rem)] leading-none text-cream">
@@ -49,24 +49,22 @@ export function Hero() {
           <p className="mt-3 font-display text-[clamp(1.1rem,2vw,2rem)] tracking-wide text-cream">
             Full-stack Developer
           </p>
-          <ul className="font-joan mt-4 space-y-2 text-sm leading-relaxed text-cream/70 sm:text-base lg:text-lg">
+          <ul className="mt-4 space-y-2 text-sm leading-relaxed text-cream/70 sm:text-base lg:text-lg">
             <li>I design and build full-stack web products end-to-end — from clean, scalable code to interfaces people actually enjoy using.</li>
-            <li>
-              My focus is simple: fast load times, thoughtful UX, and details that hold up under real-world use. I&apos;m currently growing my skills across the stack, one shipped project at a time.
-            </li>
+            <li>My focus is simple: fast load times, thoughtful UX, and details that hold up under real-world use.</li>
           </ul>
 
           <div className="mt-6 flex items-center gap-4 sm:mt-8">
             {[
               { Icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
               { Icon: Github, href: "https://github.com", label: "GitHub" },
-              { Icon: Twitter, href: "https://twitter.com", label: "Twitter" },
+              { Icon: Mail, href: "mailto:naima.elbaz@gmail.com", label: "Email" },
             ].map(({ Icon, href, label }) => (
               <a
                 key={label}
                 href={href}
-                target="_blank"
-                rel="noreferrer"
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noreferrer" : undefined}
                 aria-label={label}
                 className="grid h-11 w-11 place-items-center rounded-full border border-cream/40 text-cream transition-all hover:scale-110 hover:border-copper hover:text-copper sm:h-12 sm:w-12"
               >
@@ -77,17 +75,15 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 mx-auto w-full min-[1871px]:max-w-7xl">
-        {/* NEW Circular Contact Me Button (Bottom Left) */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 mx-auto hidden w-full sm:block min-[1871px]:max-w-7xl">
         <a
           href="#contact"
           aria-label="Contact Me"
-          className="pointer-events-auto group absolute bottom-24 left-6 flex h-32 w-32 items-center justify-center transition-transform hover:scale-105 sm:bottom-28 sm:left-12 sm:h-36 sm:w-36"
+          className="pointer-events-auto group absolute bottom-20 right-4 flex h-12 items-center gap-2 rounded-full border border-cream/25 bg-ink/90 px-4 text-sm font-semibold text-cream shadow-lg backdrop-blur sm:bottom-28 sm:left-12 sm:h-36 sm:w-36 sm:flex-col sm:justify-center sm:rounded-full sm:border-0 sm:bg-transparent sm:p-0 sm:text-inherit sm:shadow-none sm:backdrop-blur-none"
         >
-          {/* Rotating Circular Text */}
           <svg
             viewBox="0 0 100 100"
-            className="absolute inset-0 h-full w-full animate-[spin_12s_linear_infinite] fill-black"
+            className="absolute inset-0 hidden h-full w-full animate-[spin_12s_linear_infinite] fill-black sm:block"
           >
             <path
               id="textPath"
@@ -101,18 +97,17 @@ export function Hero() {
             </text>
           </svg>
 
-          {/* Center Black Circle with Arrow */}
-          <div className="grid h-14 w-14 place-items-center rounded-full bg-black text-cream transition-transform group-hover:scale-110 sm:h-16 sm:w-16">
-            <ArrowUpRight className="h-5 w-5 transition-transform group-hover:rotate-45 sm:h-6 sm:w-6" />
+          <div className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-copper text-ink transition-transform group-hover:scale-110 sm:absolute sm:h-16 sm:w-16 sm:bg-black sm:text-cream">
+            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:rotate-45 sm:h-6 sm:w-6" />
           </div>
+          <span className="sm:hidden">Contact me</span>
         </a>
-
       </div>
 
       <a
         href="#about"
         aria-label="Scroll down to about section"
-        className="group absolute bottom-4 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center text-copper transition-transform hover:translate-y-1"
+        className="group absolute bottom-2 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center text-copper transition-transform hover:translate-y-1 sm:bottom-4"
       >
         <span className="relative flex h-10 w-6 justify-center rounded-full border-2 border-current shadow-[0_0_12px_1px_oklch(0.7_0.12_70/0.2)]">
           <span className="mt-1.5 h-2 w-1 animate-pulse rounded-full bg-current" />

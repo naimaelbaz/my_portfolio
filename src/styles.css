@@ -95,6 +95,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 2rem;
   }
 
   * {
@@ -102,10 +103,26 @@
   }
 
   body {
+    overflow-x: hidden;
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+  }
+
+  img,
+  svg {
+    display: block;
+  }
+
+  ::selection {
+    background: var(--copper);
+    color: var(--ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--copper);
+    outline-offset: 4px;
   }
 
   h1,
@@ -114,6 +131,20 @@
   .font-display {
     font-family: var(--font-display);
     letter-spacing: 0.01em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
 

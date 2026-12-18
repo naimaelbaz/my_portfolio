@@ -55,7 +55,7 @@ function SkillMarquee({ items, direction = 'left', speed = 28 }) {
   const repeated = [...items, ...items];
 
   return (
-    <div className="relative overflow-hidden rounded-[1.75rem] border border-cream/15  p-4 backdrop-blur-sm sm:p-6">
+    <div className="relative overflow-hidden rounded-[1.75rem] p-4 backdrop-blur-sm sm:p-6">
       <style>{marqueeCSS}</style>
       <div
         className="flex w-max items-center gap-5"
@@ -70,7 +70,7 @@ function SkillMarquee({ items, direction = 'left', speed = 28 }) {
             href={item.href}
             target="_blank"
             rel="noreferrer"
-            className="flex shrink-0 items-center gap-2 rounded-full border border-cream/15 bg-white/2 px-4 py-2 text-cream transition-transform duration-200 hover:scale-[1.04]"
+            className="flex shrink-0 items-center gap-2 rounded-full bg-white/2 px-4 py-2 text-cream transition-transform duration-200 hover:scale-[1.04]"
             style={{ color: item.hoverColor ?? '#f5efe6' }}
             aria-label={item.title}
           >

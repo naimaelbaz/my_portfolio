@@ -46,7 +46,7 @@ export function Services() {
 				</h2>
 
 				{/* Cards */}
-				<div className="mt-12 grid gap-12 md:grid-cols-3 md:gap-5">
+				<div className="mt-12 grid gap-12 md:grid-cols-3 md:gap-7 lg:gap-10">
 					{services.map(({ title, body, image }, i) => (
 						<Reveal
 							key={title}
@@ -55,10 +55,10 @@ export function Services() {
 						>
 							{/* Icon holder, overlapping the top of the card */}
 							<div className="absolute left-1/2 top-0 z-10 flex -translate-x-1/2 flex-col items-center">
-								<span className="h-1.5 w-24 rounded-full bg-clay-deep/80" />
-								<div className="mt-2 grid h-24 w-28 place-items-center rounded-[1.75rem] bg-clay-deep shadow-[0_14px_30px_-12px_oklch(0_0_0/0.6)]">
+								<span className="h-1.5 w-28 rounded-full bg-clay-deep/80" />
+								<div className="mt-2 grid h-28 w-32 place-items-center rounded-[1.75rem] bg-clay-deep shadow-[0_14px_30px_-12px_oklch(0_0_0/0.6)]">
 									<img
-										className="h-16 w-16 object-contain"
+										className="h-20 w-20 object-contain"
 										src={image}
 										alt=""
 									/>
@@ -66,7 +66,7 @@ export function Services() {
 							</div>
 
 							{/* Card body */}
-							<div className="min-h-[260px] w-full max-w-sm rounded-[2rem] bg-clay-deep px-7 pb-8 pt-24 shadow-[0_24px_60px_-24px_oklch(0_0_0/0.6)] sm:px-9">
+							<div className="min-h-[300px] w-full max-w-[430px] rounded-[2rem] bg-clay-deep px-8 pb-10 pt-28 shadow-[0_24px_60px_-24px_oklch(0_0_0/0.6)] sm:px-10">
 								<h3 className="font-display text-xl text-cream sm:text-2xl">
 									{title}
 								</h3>

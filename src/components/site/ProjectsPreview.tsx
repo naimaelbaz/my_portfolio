@@ -5,7 +5,7 @@ import { projects } from "@/data/projects";
 
 export function ProjectsPreview() {
   const trackRef = useRef<HTMLDivElement>(null);
-  const [active, setActive] = useState(0);
+  const [active, setActive] = useState(projects.length > 1 ? 1 : 0);
 
   // find the card closest to the center of the track
   const updateActive = useCallback(() => {
@@ -26,9 +26,25 @@ export function ProjectsPreview() {
   }, []);
 
   useEffect(() => {
-    updateActive();
+    const el = trackRef.current;
+    if (!el) return;
+
+    const centerInitialProject = () => {
+      const initialIndex = projects.length > 1 ? 1 : 0;
+      const card = el.children[initialIndex] as HTMLElement | undefined;
+      if (!card) return;
+
+      el.scrollLeft = card.offsetLeft + card.offsetWidth / 2 - el.clientWidth / 2;
+      setActive(initialIndex);
+    };
+
+    const frame = requestAnimationFrame(centerInitialProject);
     window.addEventListener("resize", updateActive);
-    return () => window.removeEventListener("resize", updateActive);
+
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("resize", updateActive);
+    };
   }, [updateActive]);
 
   const goTo = (index: number) => {
@@ -102,12 +118,10 @@ export function ProjectsPreview() {
                   }`}
                 >
                   <img
-                    src={p.image}
+                    src={p.coverImage}
                     alt={p.title}
                     loading="lazy"
-                    width={1280}
-                    height={800}
-                    className="aspect-[16/12] w-full rounded-2xl bg-black object-cover"
+                    className=" w-full  object-cover rounded-2xl border bg-black transition-all duration-500"
                   />
                   <div className="flex flex-1 flex-col px-2 pb-1 pt-5">
                     <h3 className="font-display text-[length:clamp(1.15rem,2cqw,1.5rem)] text-cream">
@@ -118,8 +132,8 @@ export function ProjectsPreview() {
                     </p>
                     <div className="mt-5 flex justify-end">
                       <Link
-                        to="/projects"
-                        hash={p.slug}
+                        to="/projectDetails/$slug"
+                        params={{ slug: p.slug }}
                         className="inline-flex items-center gap-1 rounded-full bg-copper/40 p-1 pr-2 text-xs font-semibold text-cream transition-colors hover:bg-copper/60"
                       >
                         <span className="rounded-full bg-ink px-4 py-2">View Details</span>

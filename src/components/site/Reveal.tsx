@@ -11,10 +11,13 @@ export function Reveal({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  const [canReveal, setCanReveal] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
+    if (!el || !("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     const io = new IntersectionObserver(
       (entries) => {
         if (entries[0]?.isIntersecting) {
@@ -25,6 +28,7 @@ export function Reveal({
       { threshold: 0.15 },
     );
     io.observe(el);
+    setCanReveal(true);
     return () => io.disconnect();
   }, []);
 
@@ -32,8 +36,8 @@ export function Reveal({
     <div
       ref={ref}
       style={{ transitionDelay: `${delay}ms` }}
-      className={`transition-all duration-700 ease-out ${
-        visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+      className={`transition-[opacity,transform] duration-500 ease-out ${
+        canReveal && !visible ? "translate-y-3 opacity-0" : "translate-y-0 opacity-100"
       } ${className}`}
     >
       {children}

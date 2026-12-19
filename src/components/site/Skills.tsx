@@ -15,6 +15,7 @@ import {
   SiFigma,
   SiKubernetes,
 } from 'react-icons/si';
+import { Reveal } from "./Reveal";
 
 const skillList = [
   { node: <SiPython />, title: 'Python', href: 'https://www.python.org', hoverColor: '#3776ab' },
@@ -55,10 +56,10 @@ function SkillMarquee({ items, direction = 'left', speed = 28 }) {
   const repeated = [...items, ...items];
 
   return (
-    <div className="relative overflow-hidden rounded-[1.75rem] p-4 backdrop-blur-sm sm:p-6">
+    <div className="skill-marquee relative overflow-hidden rounded-[1.75rem] p-4 backdrop-blur-sm sm:p-6">
       <style>{marqueeCSS}</style>
       <div
-        className="flex w-max items-center gap-5"
+        className="skill-marquee-track flex w-max items-center gap-5"
         style={{
           animation: `${direction === 'right' ? 'skill-scroll-right' : 'skill-scroll-left'} ${speed}s linear infinite`,
           minWidth: 'max-content',
@@ -70,6 +71,8 @@ function SkillMarquee({ items, direction = 'left', speed = 28 }) {
             href={item.href}
             target="_blank"
             rel="noreferrer"
+            tabIndex={index >= items.length ? -1 : undefined}
+            aria-hidden={index >= items.length}
             className="flex shrink-0 items-center gap-2 rounded-full bg-white/2 px-4 py-2 text-cream transition-transform duration-200 hover:scale-[1.04]"
             style={{ color: item.hoverColor ?? '#f5efe6' }}
             aria-label={item.title}
@@ -87,7 +90,7 @@ export function Skills() {
   return (
     <section id="skills" className="relative overflow-hidden bg-forest-soft py-8 sm:py-12">
       <div className="relative mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
-        <div className="w-full">
+          <Reveal className="w-full">
           <div className="flex justify-start pb-5">
             <p className="flex items-center gap-1.5 font-display text-[1.1rem] font-medium tracking-[0.14em] text-cream leading-none">
               <svg
@@ -108,11 +111,15 @@ export function Skills() {
               <span className="block text-copper">Behind My Development</span>
             </h2>
           </div>
-        </div>
+          </Reveal>
 
         <div className="mt-10 space-y-5">
-          <SkillMarquee items={skillList} direction="left" speed={28} />
-          <SkillMarquee items={skillList} direction="right" speed={32} />
+          <Reveal>
+            <SkillMarquee items={skillList} direction="left" speed={28} />
+          </Reveal>
+          <Reveal delay={100}>
+            <SkillMarquee items={skillList} direction="right" speed={32} />
+          </Reveal>
         </div>
       </div>
     </section>

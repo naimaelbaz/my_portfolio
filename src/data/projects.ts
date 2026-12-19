@@ -4,7 +4,7 @@ import pingpongCover from "@/assets/pingpong/cover.png";
 import iotCover from "@/assets/iot/cover.png";
 import cloud1Cover from "@/assets/cloud-1/cover.png";
 import cloud1img from "@/assets/cloud-1/cloud1img.png";
-// import swiftyCover from "@/assets/swifty-protein/cover.png";
+import swiftyCover from "@/assets/swifty-protein/cover.png";
 import plakkarCover from "@/assets/plakkar/cover.png";
 import projectFallback from "@/assets/project-1.jpg";
 
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     icon: Film,
     year: "2026",
     stack: [
-      "TypeScript", "Next.js 16", "React 19", "Tailwind CSS v4",
+      "TypeScript", "Next.js", "React", "Tailwind CSS v4",
       "Node.js", "Express", "MongoDB", "Passport.js", "FFmpeg", "BitTorrent",
     ],
     highlights: [
@@ -165,7 +165,7 @@ export const projects: Project[] = [
       "Face ID / Touch ID login with password fallback, and auto-lock on resume",
       "Search, favorites, side-by-side comparison, offline cache and snapshot sharing",
     ],
-    coverImage: projectFallback,
+    coverImage: swiftyCover,
     screenshots: swiftyShots,
     repo: "https://github.com/naimaelbaz/swifty-protein",
   },

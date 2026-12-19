@@ -28,7 +28,7 @@ export function SiteNav() {
   return (
     <header className="absolute inset-x-0 top-0 z-50">
       <nav className="mx-auto flex w-full max-w-[1700px] items-center justify-between px-5 py-5 sm:px-8 sm:py-7 lg:px-10" aria-label="Main navigation">
-        <Link to="/" className="flex items-center gap-2" aria-label="Naima El Baz — Home">
+        <Link to="/" className="flex items-center gap-2 transition-transform duration-300 hover:scale-[1.03]" aria-label="Naima El Baz — Home">
           <img src={logo} alt="" className="h-auto w-32 shrink-0 object-contain sm:w-40" />
         </Link>
 
@@ -62,7 +62,7 @@ export function SiteNav() {
 
       {open && (
         <div className="px-5 md:hidden">
-          <ul id="mobile-navigation" className="mx-auto max-w-md space-y-1 rounded-3xl border border-cream/10 bg-ink/95 p-3 shadow-2xl backdrop-blur-xl">
+          <ul id="mobile-navigation" className="mobile-nav-panel mx-auto max-w-md space-y-1 rounded-3xl border border-cream/10 bg-ink/95 p-3 shadow-2xl backdrop-blur-xl">
             {links.map((l) => (
               <li key={l.label}>
                 <Link

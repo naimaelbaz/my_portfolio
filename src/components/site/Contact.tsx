@@ -9,9 +9,9 @@ export function Contact() {
   return (
     <section id="contact" className="bg-linear-to-b from-clay to-clay-deep py-16 sm:py-24">
       <div className="mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
-        <h2 className="text-center font-display text-3xl text-ink sm:text-4xl md:relative md:top-10">
+        <Reveal className="text-center font-display text-3xl text-ink sm:text-4xl md:relative md:top-10">
           CONTACT ME
-        </h2>
+        </Reveal>
         <Reveal className="mt-6 rounded-4xl bg-clay-deep/70 p-5 sm:p-10 md:mt-0 md:contactme-card md:rounded-none md:px-[6cqw] md:pb-[5cqw] md:pt-[9cqw]">
           <form
             className="mx-auto max-w-2xl space-y-4"

@@ -6,14 +6,19 @@ export const Route = createFileRoute("/projectDetails/$slug")({
   loader: ({ params }) => {
     const project = projects.find((item) => item.slug === params.slug);
     if (!project) throw notFound();
-    return project;
+    // Keep loader data serializable for SSR hydration; Project.icon is a React component.
+    return { slug: project.slug };
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: `${loaderData?.title ?? "Project"} — Naima El Baz` },
+      {
+        title: `${projects.find((item) => item.slug === loaderData?.slug)?.title ?? "Project"} — Naima El Baz`,
+      },
       {
         name: "description",
-        content: loaderData?.tagline ?? "Project details by Naima El Baz.",
+        content:
+          projects.find((item) => item.slug === loaderData?.slug)?.tagline ??
+          "Project details by Naima El Baz.",
       },
     ],
   }),
@@ -22,7 +27,9 @@ export const Route = createFileRoute("/projectDetails/$slug")({
 });
 
 function ProjectDetailsRoute() {
-  const project = Route.useLoaderData();
+  const { slug } = Route.useLoaderData();
+  const project = projects.find((item) => item.slug === slug);
+  if (!project) throw notFound();
   return <ProjectDetails project={project} />;
 }
 

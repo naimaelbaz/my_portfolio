@@ -26,6 +26,7 @@ export function Services() {
 		>
 			<div className="relative mx-auto w-full max-w-[1700px] px-5 sm:px-8 lg:px-8">
 				{/* Header */}
+				<Reveal>
 				<p className="flex items-center gap-1.5 pb-3.5 font-display text-[1.1rem] font-medium leading-none tracking-[0.1em] text-cream">
 					<svg
 						aria-hidden="true"
@@ -44,6 +45,7 @@ export function Services() {
 				<h2 className="mt-3 font-display text-3xl text-cream sm:text-4xl">
 					Services <span className="text-forest">I Provide</span>
 				</h2>
+				</Reveal>
 
 				{/* Cards */}
 				<div className="mt-12 grid gap-12 md:grid-cols-3 md:gap-7 lg:gap-10">
@@ -51,10 +53,10 @@ export function Services() {
 						<Reveal
 							key={title}
 							delay={i * 150}
-							className="relative flex justify-center pt-14"
+							className="group relative flex justify-center pt-14"
 						>
 							{/* Icon holder, overlapping the top of the card */}
-							<div className="absolute left-1/2 top-0 z-10 flex -translate-x-1/2 flex-col items-center">
+							<div className="absolute left-1/2 top-0 z-10 flex -translate-x-1/2 flex-col items-center transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-[1.03]">
 								<span className="h-1.5 w-28 rounded-full bg-clay-deep/80" />
 								<div className="mt-2 grid h-28 w-32 place-items-center rounded-[1.75rem] bg-clay-deep shadow-[0_14px_30px_-12px_oklch(0_0_0/0.6)]">
 									<img
@@ -79,12 +81,14 @@ export function Services() {
 				</div>
 
 				{/* Footer sentence */}
+				<Reveal delay={150}>
 				<p className="mx-auto mt-16 max-w-3xl text-center text-lg leading-relaxed text-cream sm:text-2xl">
 					Crafting seamless digital experiences with{" "}
 					<span className="text-forest">clean design</span>,{" "}
 					<span className="text-forest">smooth performance</span>, and{" "}
 					<span className="text-forest">smart functionality</span>
 				</p>
+				</Reveal>
 			</div>
 		</section>
 	);

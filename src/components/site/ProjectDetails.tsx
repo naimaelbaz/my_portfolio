@@ -1,12 +1,16 @@
 import { Link } from "@tanstack/react-router";
 import {
   ArrowLeft,
-  Calendar,
   ExternalLink,
+  Gamepad2,
   Github,
   Linkedin,
   Layers3,
   ListChecks,
+  Monitor,
+  Server,
+  Smartphone,
+  Sparkles,
   Zap,
 } from "lucide-react";
 import type { Project } from "@/data/projects";
@@ -16,27 +20,56 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 
 export function ProjectDetails({ project }: { project: Project }) {
   const screenshots = (project.screenshots ?? []).filter((src) => src !== project.coverImage);
-  const heroImages = screenshots.length > 0 ? screenshots : [project.coverImage];
+  const heroImages = [project.coverImage, ...screenshots];
+  const categoryLabel = `${project.type.charAt(0).toUpperCase()}${project.type.slice(1)}`;
+  const normalizedCategory = project.type.toLowerCase();
+  const CategoryIcon = normalizedCategory.includes("mobile")
+    ? Smartphone
+    : normalizedCategory.includes("game")
+      ? Gamepad2
+      : normalizedCategory.includes("system")
+        ? Server
+        : Monitor;
 
   return (
-    <main className="min-h-screen bg-clay-deep">
-      <section className="relative overflow-hidden bg-forest pt-32 pb-10 sm:pb-14">
+    <main
+      className="min-h-screen"
+      style={{
+        background:
+          "linear-gradient(135deg, var(--forest-deep) 0%, var(--forest) 20%, var(--forest-soft) 40%, var(--copper) 60%, var(--clay) 80%, var(--clay-deep) 100%)",
+      }}
+    >
+      <section className="relative overflow-hidden pt-32 pb-10 sm:pb-14">
         <div className="pointer-events-none absolute -right-20 top-20 h-80 w-80 blob bg-clay/20" />
         <SiteNav />
 
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
-          <Link to="/" hash="projects" className="inline-flex items-center gap-2 text-xs font-semibold text-cream/70 transition-colors hover:text-copper">
-            <ArrowLeft className="h-4 w-4" /> Back to projects
+          <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-12">
+            <div className="relative z-10 flex flex-col items-start lg:justify-between lg:py-5">
+              <Link to="/" hash="projects" className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-ink/25 px-4 py-2 text-sm font-semibold text-cream/80 transition-colors hover:border-copper/50 hover:text-copper">
+                <ArrowLeft className="h-3.5 w-3.5" /> Back to Projects
           </Link>
 
-          <div className="mt-8 grid items-center gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-12">
-            <div className="relative z-10">
-              <div className="flex flex-wrap items-center gap-3 text-xs text-cream/65">
-                <span className="rounded-full bg-copper/15 px-3 py-1.5 font-semibold text-copper">{project.type}</span>
-                <span className="inline-flex items-center gap-1.5"><Calendar className="h-3.5 w-3.5" /> {project.year}</span>
+              <div className="mt-7 lg:my-auto lg:py-8">
+                <div className="inline-flex items-center gap-2 rounded-full border border-cream/15 bg-cream/5 px-4 py-2 text-sm font-semibold text-cream/85">
+                  <CategoryIcon className="h-4 w-4 text-copper" />
+                  {categoryLabel}
+                </div>
+
+                <h1 className="mt-5 flex items-center gap-3 font-sans text-5xl font-bold tracking-tight text-cream sm:text-6xl lg:text-7xl">
+                  {project.title}
+                  <Sparkles aria-hidden="true" className="h-6 w-6 shrink-0 text-copper sm:h-7 sm:w-7" />
+                </h1>
+                <p className="mt-4 max-w-md text-lg leading-relaxed text-cream/80 sm:text-xl">{project.tagline}</p>
               </div>
-              <h1 className="mt-5 font-display text-5xl text-copper sm:text-7xl">{project.title}</h1>
-              <p className="mt-4 max-w-xl text-base leading-relaxed text-cream/80 sm:text-lg">{project.tagline}</p>
+
+              <ul aria-label="Technologies" className="mt-6 flex flex-wrap gap-2.5 lg:mt-0">
+                {project.stack.slice(0, 4).map((technology) => (
+                  <li key={technology} className="rounded-full border border-cream/20 bg-ink/20 px-3.5 py-1.5 text-xs font-medium text-cream/80 sm:text-sm">
+                    {technology}
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="min-w-0 rounded-[2rem] border border-cream/10 bg-ink/25 p-3 shadow-2xl backdrop-blur-sm">

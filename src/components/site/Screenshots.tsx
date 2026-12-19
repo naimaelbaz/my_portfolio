@@ -44,7 +44,7 @@ export function Screenshots({ images, title }: { images: string[]; title: string
         {images.map((src, index) => (
           <figure
             key={src}
-            className="w-full shrink-0 snap-start overflow-hidden rounded-2xl border border-cream/15 bg-ink p-2"
+            className="w-[88%] shrink-0 snap-start overflow-hidden rounded-2xl border border-cream/15 bg-ink p-2 sm:w-[72%] lg:w-[54%]"
           >
             <img
               src={src}

@@ -16,17 +16,11 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 
 export function ProjectDetails({ project }: { project: Project }) {
   const screenshots = (project.screenshots ?? []).filter((src) => src !== project.coverImage);
-  const heroImages = [project.coverImage, ...screenshots];
+  const heroImages = screenshots.length > 0 ? screenshots : [project.coverImage];
 
   return (
-    <main
-      className="min-h-screen"
-      style={{
-        background:
-          "linear-gradient(135deg, var(--forest-deep) 0%, var(--forest) 20%, var(--forest-soft) 40%, var(--copper) 60%, var(--clay) 80%, var(--clay-deep) 100%)",
-      }}
-    >
-      <section className="relative overflow-hidden pt-32 pb-10 sm:pb-14">
+    <main className="min-h-screen bg-clay-deep">
+      <section className="relative overflow-hidden bg-forest pt-32 pb-10 sm:pb-14">
         <div className="pointer-events-none absolute -right-20 top-20 h-80 w-80 blob bg-clay/20" />
         <SiteNav />
 

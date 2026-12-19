@@ -8,7 +8,7 @@ type NavLink = { label: string; to: "/" | "/projects"; hash?: string };
 const links: NavLink[] = [
   { label: "Home", to: "/" },
   { label: "About", to: "/", hash: "about" },
-  { label: "Projects", to: "/projects" },
+  { label: "Projects", to: "/", hash: "projects" },
   { label: "Services", to: "/", hash: "services" },
   { label: "Contact", to: "/", hash: "contact" },
 ];

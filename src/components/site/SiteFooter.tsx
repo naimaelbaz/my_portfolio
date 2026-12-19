@@ -9,9 +9,9 @@ export function SiteFooter() {
         </p>
         <div className="flex items-center gap-3">
           {[
-            { Icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-            { Icon: Github, href: "https://github.com", label: "GitHub" },
-            { Icon: Mail, href: "mailto:naima.elbaz@gmail.com", label: "Email" },
+            { Icon: Linkedin, href: "https://www.linkedin.com/in/naima-el-baz/", label: "LinkedIn" },
+            { Icon: Github, href: "https://github.com/naimaelbaz/", label: "GitHub" },
+            { Icon: Mail, href: "mailto:nnaimaelbaz@gmail.com", label: "Email" },
           ].map(({ Icon, href, label }) => (
             <a
               key={label}

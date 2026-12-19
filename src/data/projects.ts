@@ -8,6 +8,17 @@ import cloud1img from "@/assets/cloud-1/cloud1img.png";
 import plakkarCover from "@/assets/plakkar/cover.png";
 import projectFallback from "@/assets/project-1.jpg";
 
+import {
+  Atom,
+  BrainCircuit,
+  Boxes,
+  Cloud,
+  Film,
+  Gamepad2,
+  ShoppingBag,
+  type LucideIcon,
+} from "lucide-react";
+
 /*** Hypertube Screenshots ***/
 const hypertubeShots = Object.entries(
   import.meta.glob<string>("/src/assets/hypertube/*.{png,jpg,jpeg,webp}", {
@@ -57,6 +68,7 @@ export type Project = {
   title: string;
   tagline: string;
   description: string;
+  icon: LucideIcon;
   type: string;
   year: string;
   stack: string[];
@@ -76,6 +88,7 @@ export const projects: Project[] = [
     description:
       "A full-stack media platform that downloads videos over BitTorrent on the server and streams them to the browser as they arrive. Formats browsers can't play natively, such as MKV and AVI, are transcoded on the fly with FFmpeg.",
     type: "Full-stack · web application",
+    icon: Film,
     year: "2026",
     stack: [
       "TypeScript", "Next.js 16", "React 19", "Tailwind CSS v4",
@@ -100,6 +113,7 @@ export const projects: Project[] = [
     description:
       "A Gomoku game built for the 42 Gomoku project, played in a web interface. The AI opponent is written in C++ using the Minimax family of algorithms, and the game implements captures, the double-three restriction and endgame capture rules on a 19x19 board.",
     type: "AI Game · Web application",
+    icon: BrainCircuit,
     year: "2026",
     stack: [
       "C++", "React", "Node.js", "JavaScript", "SQLite",
@@ -122,6 +136,7 @@ export const projects: Project[] = [
     description:
       "A single-page web application where players sign in, chat, and play Pong against each other in real time. Matches, tournaments, and presence are synchronized over WebSockets with an authoritative game loop on the server.",
     type: "ping-pong game · web application",
+    icon: Gamepad2,
     year: "2025",
     stack: ["TypeScript", "React", "Node.js", "WebSocket", "PostgreSQL"],
     highlights: [
@@ -141,6 +156,7 @@ export const projects: Project[] = [
     description:
       "A cross-platform Flutter app for interactive 3D visualization of ligand structures from the RCSB Protein Data Bank. It fetches .cif files, parses atoms and bonds asynchronously, and renders them with CPK coloring and touch gestures. Access is protected by biometric login, and the app locks itself again whenever it returns from the background.",
     type: "mobile app · 3D visualization",
+    icon: Atom,
     year: "2025",
     stack: ["Flutter", "Dart", "Firebase"],
     highlights: [
@@ -160,6 +176,7 @@ export const projects: Project[] = [
     description:
       "An introduction to Kubernetes through three hands-on parts: a K3s cluster of virtual machines provisioned with Vagrant, several web applications routed through an Ingress, and a K3d cluster running Argo CD for continuous deployment from a Git repository.",
     type: "system · DevOps",
+    icon: Boxes,
     year: "2026",
     stack: ["Kubernetes", "K3s", "K3d", "Vagrant", "Argo CD", "Docker", "Bash"],
     highlights: [
@@ -178,6 +195,7 @@ export const projects: Project[] = [
     description:
       "A mobile marketplace app designed to connect buyers and sellers through a seamless fashion shopping experience. During my Frontend UX/UI internship at Digitaliftup, I worked on designing the application interfaces in Figma and developing cross-platform mobile front ends using Flutter. The project covers product discovery, search and filtering, product details, seller profiles, item listing, order management and payment experiences.",
     type: "mobile app · marketplace · UX/UI design",
+    icon: ShoppingBag,
     year: "2025",
     stack: ["Flutter", "Dart", "Figma"],
     highlights: [
@@ -198,6 +216,7 @@ export const projects: Project[] = [
     description:
       "Automated deployment of a full WordPress website on a cloud server. NGINX with TLS, WordPress and MariaDB each run in their own Docker container, and an Ansible playbook installs Docker, copies the project, builds the images and starts everything on a fresh Ubuntu server in about ten minutes.",
     type: "system · DevOps",
+    icon: Cloud,
     year: "2025",
     stack: ["Ansible", "Docker", "Docker Compose", "NGINX", "WordPress", "MariaDB", "Bash"],
     highlights: [

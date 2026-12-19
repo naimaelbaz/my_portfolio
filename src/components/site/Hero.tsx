@@ -56,9 +56,9 @@ export function Hero() {
 
           <div className="mt-6 flex items-center gap-4 sm:mt-8">
             {[
-              { Icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-              { Icon: Github, href: "https://github.com", label: "GitHub" },
-              { Icon: Mail, href: "mailto:naima.elbaz@gmail.com", label: "Email" },
+              { Icon: Linkedin, href: "https://www.linkedin.com/in/naima-el-baz/", label: "LinkedIn" },
+              { Icon: Github, href: "https://github.com/naimaelbaz/", label: "GitHub" },
+              { Icon: Mail, href: "mailto:nnaimaelbaz@gmail.com", label: "Email" },
             ].map(({ Icon, href, label }) => (
               <a
                 key={label}

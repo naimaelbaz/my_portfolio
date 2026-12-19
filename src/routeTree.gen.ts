@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as ApiContactRouteImport } from './routes/api.contact'
 import { Route as ProjectDetailsSlugRouteImport } from './routes/projectDetails.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const ProjectsRoute = ProjectsRouteImport.update({
   path: '/projects',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiContactRoute = ApiContactRouteImport.update({
+  id: '/api/contact',
+  path: '/api/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProjectDetailsSlugRoute = ProjectDetailsSlugRouteImport.update({
   id: '/projectDetails/$slug',
   path: '/projectDetails/$slug',
@@ -32,30 +38,34 @@ const ProjectDetailsSlugRoute = ProjectDetailsSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/projects': typeof ProjectsRoute
+  '/api/contact': typeof ApiContactRoute
   '/projectDetails/$slug': typeof ProjectDetailsSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/projects': typeof ProjectsRoute
+  '/api/contact': typeof ApiContactRoute
   '/projectDetails/$slug': typeof ProjectDetailsSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/projects': typeof ProjectsRoute
+  '/api/contact': typeof ApiContactRoute
   '/projectDetails/$slug': typeof ProjectDetailsSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/projects' | '/projectDetails/$slug'
+  fullPaths: '/' | '/projects' | '/api/contact' | '/projectDetails/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/projects' | '/projectDetails/$slug'
-  id: '__root__' | '/' | '/projects' | '/projectDetails/$slug'
+  to: '/' | '/projects' | '/api/contact' | '/projectDetails/$slug'
+  id: '__root__' | '/' | '/projects' | '/api/contact' | '/projectDetails/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ProjectsRoute: typeof ProjectsRoute
+  ApiContactRoute: typeof ApiContactRoute
   ProjectDetailsSlugRoute: typeof ProjectDetailsSlugRoute
 }
 
@@ -75,6 +85,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProjectsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/contact': {
+      id: '/api/contact'
+      path: '/api/contact'
+      fullPath: '/api/contact'
+      preLoaderRoute: typeof ApiContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/projectDetails/$slug': {
       id: '/projectDetails/$slug'
       path: '/projectDetails/$slug'
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ProjectsRoute: ProjectsRoute,
+  ApiContactRoute: ApiContactRoute,
   ProjectDetailsSlugRoute: ProjectDetailsSlugRoute,
 }
 export const routeTree = rootRouteImport

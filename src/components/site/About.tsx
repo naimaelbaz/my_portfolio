@@ -5,8 +5,8 @@ import { Reveal } from "./Reveal";
 const facts = [
   { label: "Name", value: "Naima El Baz" },
   { label: "From", value: "Ouarzazate, Morocco" },
-  { label: "Email", value: "naima.elbaz@gmail.com" },
-  { label: "Languages", value: "Arabic, French, English" },
+  { label: "Email", value: "nnaimaelbaz@gmail.com" },
+  { label: "Phone Number", value: "+212 6 90 32 65 71" },
 ];
 
 export function About() {
@@ -61,10 +61,12 @@ export function About() {
               <Mail className="h-4 w-4" /> Contact Me
             </a>
             <a
-              href="mailto:naima.elbaz@gmail.com?subject=Portfolio%20CV%20request"
+              href="/Naima_El_Baz_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-cream/40 px-6 py-3 text-sm font-semibold text-cream transition-colors hover:border-copper hover:text-copper"
             >
-              <Download className="h-4 w-4" /> Request CV
+              <Download className="h-4 w-4" /> Download CV
             </a>
           </div>
         </Reveal>

@@ -11,7 +11,11 @@ export function Screenshots({ images, title }: { images: string[]; title: string
 
     const next = Math.max(0, Math.min(images.length - 1, index));
     const slide = track.children[next] as HTMLElement | undefined;
-    slide?.scrollIntoView({ behavior: "smooth", inline: "start", block: "nearest" });
+    if (!slide) return;
+
+    const slidePosition =
+      track.scrollLeft + slide.getBoundingClientRect().left - track.getBoundingClientRect().left;
+    track.scrollTo({ left: slidePosition, behavior: "smooth" });
   };
 
   const updateActive = () => {
@@ -44,7 +48,7 @@ export function Screenshots({ images, title }: { images: string[]; title: string
         {images.map((src, index) => (
           <figure
             key={src}
-            className="w-[88%] shrink-0 snap-start overflow-hidden rounded-2xl border border-cream/15 bg-ink p-2 sm:w-[72%] lg:w-[54%]"
+            className="w-full shrink-0 snap-start overflow-hidden rounded-2xl border border-cream/15 bg-ink p-2"
           >
             <img
               src={src}

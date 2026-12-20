@@ -43,7 +43,7 @@ export function Services() {
 					<span>My Services</span>
 				</p>
 				<h2 className="mt-3 font-display text-3xl text-cream sm:text-4xl">
-					Services <span className="text-forest">I Provide</span>
+					Services <span className="text-forest-deep">I Provide</span>
 				</h2>
 				</Reveal>
 

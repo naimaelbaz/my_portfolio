@@ -66,25 +66,27 @@ export function ProjectsPreview() {
     >
       {/* @container: every cqw unit below is relative to this wrapper's width (= the card width) */}
       <div className="@container relative mx-auto w-full max-w-[1700px]">
-        {/* Header: inside the top-left notch on md+, normal flow on mobile */}
-        <Reveal className="relative z-10 px-5 pb-6 pt-8 sm:px-8 md:absolute md:left-[max(1rem,2cqw)] md:top-[max(0.75rem,1.5cqw)] md:p-0">
-          <div className="flex justify-start pb-3.5">
-            <p className="flex items-center gap-1.5 font-display text-[length:clamp(0.8rem,1.2cqw,1.1rem)] font-medium leading-none tracking-[0.14em] text-cream">
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 70 30"
-                className="h-[1.1em] w-[3em] shrink-0 fill-none stroke-forest-deep stroke-[4]"
-              >
-                <path d="M4 15h56" strokeLinecap="round" />
-                <path d="M48 5l18 10-18 10" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-              <span className="inline-block leading-none">My Projects</span>
-            </p>
-          </div>
-          <h2 className="mt-2 pl-6 font-display text-3xl text-cream sm:text-4xl">
-            My Latest <span className="text-forest-deep">Projects</span>
-          </h2>
-        </Reveal>
+
+        <Reveal className="lg:px-8">
+				<p className="flex items-center gap-1.5 pb-3.5 font-display text-[1.1rem] font-medium leading-none tracking-[0.1em] text-cream">
+					<svg
+						aria-hidden="true"
+						viewBox="0 0 70 30"
+						className="h-[1.1rem] w-12 shrink-0 fill-none stroke-forest-deep stroke-[4]"
+					>
+						<path d="M4 15h56" strokeLinecap="round" />
+						<path
+							d="M48 5l18 10-18 10"
+							strokeLinecap="round"
+							strokeLinejoin="round"
+						/>
+					</svg>
+					   <span className="inline-block leading-none">My Projects</span>
+				</p>
+				<h2 className="mt-3 font-display text-3xl text-cream sm:text-4xl">
+					  My Latest <span className="text-forest-deep">Projects</span>
+				</h2>
+				</Reveal>
 
         {/* Masked card: fixed height from md up, content scales with width */}
         <div className="relative md:projects-card mx-auto flex w-full max-w-[1700px] flex-col justify-center bg-ink pb-8 pt-6 md:h-auto md:pb-[8cqw] md:pt-[11cqw]">

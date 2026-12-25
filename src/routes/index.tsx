@@ -30,7 +30,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <main className="relative">
+    <main className="landing-page relative">
       <SiteNav />
       <Hero />
       <About />

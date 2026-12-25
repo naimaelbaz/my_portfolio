@@ -44,9 +44,9 @@ export function ProjectDetails({ project }: { project: Project }) {
         <div className="pointer-events-none absolute -right-20 top-20 h-80 w-80 blob bg-clay/20" />
         <SiteNav />
 
-        <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-12">
-            <div className="relative z-10 flex flex-col items-start lg:justify-between lg:py-5">
+        <div className="relative mx-auto max-w-[100rem] px-5 sm:px-8">
+          <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-[0.62fr_1.38fr] lg:gap-12">
+            <div className="relative z-10 flex flex-col items-start rounded-3xl border border-cream/10 bg-ink/20 p-6 sm:p-8 lg:min-h-155 lg:justify-between lg:p-10">
               <Link to="/" hash="projects" className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-ink/25 px-4 py-2 text-sm font-semibold text-cream/80 transition-colors hover:border-copper/50 hover:text-copper">
                 <ArrowLeft className="h-3.5 w-3.5" /> Back to Projects
           </Link>
@@ -57,7 +57,7 @@ export function ProjectDetails({ project }: { project: Project }) {
                   {categoryLabel}
                 </div>
 
-                <h1 className="mt-5 flex items-center gap-3 font-sans text-5xl font-bold tracking-tight text-cream sm:text-6xl lg:text-7xl">
+                <h1 className="mt-5 flex items-center gap-3 font-sans text-4xl font-bold tracking-tight text-cream sm:text-5xl lg:text-6xl">
                   {project.title}
                   <Sparkles aria-hidden="true" className="h-6 w-6 shrink-0 text-copper sm:h-7 sm:w-7" />
                 </h1>
@@ -67,7 +67,7 @@ export function ProjectDetails({ project }: { project: Project }) {
               <Reveal delay={100}>
                 <ul aria-label="Technologies" className="mt-6 flex flex-wrap gap-2.5 lg:mt-0">
                 {project.stack.slice(0, 4).map((technology) => (
-                  <li key={technology} className="rounded-full border border-cream/20 bg-ink/20 px-3.5 py-1.5 text-xs font-medium text-cream/80 sm:text-sm">
+                  <li key={technology} className="rounded-full border border-cream/20 bg-ink/20 px-3 py-1.25 text-xs font-medium text-cream/80 sm:text-sm">
                     {technology}
                   </li>
                 ))}
@@ -83,7 +83,7 @@ export function ProjectDetails({ project }: { project: Project }) {
       </section>
 
       <section className="py-10 sm:py-14">
-        <div className="mx-auto max-w-7xl space-y-6 px-5 sm:px-8">
+        <div className="mx-auto max-w-[100rem] space-y-6 px-5 sm:px-8">
           <div className="grid gap-6 lg:grid-cols-2">
             <Reveal className="rounded-3xl border border-cream/10 bg-ink/20 p-6 transition-transform duration-300 hover:-translate-y-1 sm:p-8">
               <h2 className="flex items-center gap-3 font-display text-2xl text-copper sm:text-3xl"><Layers3 className="h-6 w-6" /> Project Overview</h2>

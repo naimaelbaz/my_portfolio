@@ -6,7 +6,8 @@ import cloud1Cover from "@/assets/cloud-1/cover.png";
 import cloud1img from "@/assets/cloud-1/cloud1img.png";
 import swiftyCover from "@/assets/swifty-protein/cover.png";
 import plakkarCover from "@/assets/plakkar/cover.png";
-import projectFallback from "@/assets/project-1.jpg";
+import bgpCover from "@/assets/bgp/cover.png";
+// import projectFallback from "@/assets/project-1.jpg";
 
 import {
   Atom,
@@ -17,6 +18,7 @@ import {
   Gamepad2,
   ShoppingBag,
   type LucideIcon,
+  Network,
 } from "lucide-react";
 
 /*** Hypertube Screenshots ***/
@@ -59,6 +61,13 @@ const swiftyShots = Object.entries(
 /*** Plakkar Screenshots ***/
 const plakkarShots = Object.entries(
   import.meta.glob<string>("/src/assets/plakkar/*.{png,jpg,jpeg,webp}", {
+    eager: true,
+    import: "default",
+  }),).map(([, url]) => url);
+
+/*** BGP Screenshots ***/
+const bgpScreenshots = Object.entries(
+  import.meta.glob<string>("/src/assets/bgp/*.{png,jpg,jpeg,webp}", {
     eager: true,
     import: "default",
   }),).map(([, url]) => url);
@@ -208,6 +217,25 @@ export const projects: Project[] = [
     ],
     coverImage: plakkarCover,
     screenshots: plakkarShots,
+  },
+  {
+    slug: "bgp-at-the-doors-of-autonomous-systems",
+    title: "BGP At Doors of Autonomous Systems",
+    tagline: "A GNS3 network project for VXLAN and BGP EVPN routing.",
+    description:
+      "A hands-on network administration project built with GNS3 and Docker. It progresses from custom routing containers to static and multicast VXLAN networks, then a BGP EVPN data-center topology using OSPF and route reflection.",
+    type: "network · system",
+    icon: Network,
+    year: "2026",
+    stack: ["GNS3", "Docker", "FRRouting", "BGP", "OSPF", "VXLAN", "EVPN", "Bash"],
+    highlights: [
+      "Alpine host and FRRouting containers with BGP, OSPF, and IS-IS support",
+      "Static and multicast VXLAN networks using bridge br0 and VNI 10",
+      "BGP EVPN topology with VTEPs, iBGP, route reflection, and automatic MAC route discovery",
+    ],
+    coverImage: bgpCover,
+    screenshots: bgpScreenshots,
+    repo: "https://github.com/naimaelbaz/Bgp-at-the-Doors-of-Autonomous-Systems-is-Simple",
   },
   {
     slug: "cloud-1",

@@ -158,9 +158,9 @@ export function ProjectsPreview() {
               className="flex items-center text-cream/70 transition-colors hover:text-copper"
             >
               <ChevronLeft className="-mr-2 h-6 w-6" />
-              <span className="hidden w-8 border-t border-dashed border-current sm:block" />
+              <span className="w-8 border-t border-dashed border-current" />
             </button>
-            <span className="whitespace-nowrap rounded-full bg-forest-soft/60 px-6 py-2 text-[length:clamp(0.7rem,1.1cqw,1rem)] tracking-widest text-cream/80">
+            <span className="whitespace-nowrap rounded-full bg-forest-soft/60 px-4 py-1.5 text-[clamp(0.62rem,1.1cqw,1rem)] tracking-widest text-cream/80 sm:px-6 sm:py-2 sm:text-[clamp(0.7rem,1.1cqw,1rem)]">
               SCROLL LEFT OR RIGHT
             </span>
             <button
@@ -169,7 +169,7 @@ export function ProjectsPreview() {
               onClick={() => goTo(active + 1)}
               className="flex items-center text-cream/70 transition-colors hover:text-copper"
             >
-              <span className="hidden w-8 border-t border-dashed border-current sm:block" />
+              <span className="w-8 border-t border-dashed border-current" />
               <ChevronRight className="-ml-2 h-6 w-6" />
             </button>
           </div>

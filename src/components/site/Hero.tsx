@@ -4,9 +4,29 @@ import portrait from "@/assets/portrait-hero.png";
 export function Hero() {
   return (
     <section className="relative overflow-x-clip bg-gradient-to-b from-forest-deep to-forest pt-24 pb-28 sm:pt-32 sm:pb-36 lg:pt-36 lg:pb-40">
+      <div className="hero-decor" aria-hidden="true">
+        <div className="hero-glow hero-glow-left" />
+        <div className="hero-glow hero-glow-right" />
+        <div className="hero-glow hero-glow-bottom" />
+        <svg className="hero-shape hero-circle hero-drift-slow" viewBox="0 0 48 48">
+          <circle cx="24" cy="24" r="22" />
+        </svg>
+        <svg className="hero-shape hero-triangle hero-drift-reverse" viewBox="0 0 64 52">
+          <path d="M32 3 61 49H3L32 3Z" />
+        </svg>
+        <div className="hero-shape hero-square hero-drift-slow" />
+        <div className="hero-dots hero-twinkle" />
+        <svg className="hero-shape hero-star hero-twinkle" viewBox="0 0 52 52">
+          <path d="M26 1c5 18 7 20 25 25-18 5-20 7-25 25C21 33 19 31 1 26 19 21 21 19 26 1Z" />
+        </svg>
+        <svg className="hero-shape hero-arc hero-drift" viewBox="0 0 180 180">
+          <path d="M178 2A176 176 0 0 0 2 178" />
+        </svg>
+      </div>
+
       <div className="relative z-10 mx-auto grid w-full max-w-[1700px] gap-8 px-4 sm:gap-10 sm:px-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.2fr)_minmax(0,0.9fr)] lg:items-center lg:gap-x-8 xl:gap-x-12">
         {/* left pills */}
-        <div className="order-2 flex flex-col items-start gap-3 sm:gap-4 lg:order-1 lg:-translate-y-16 lg:gap-[0.4vw] xl:-translate-y-20">
+        <div className="order-1 flex flex-col items-start gap-3 sm:gap-4 lg:order-1 lg:self-start lg:translate-y-0 lg:gap-[0.4vw]">
           <span className="animate-fade-in rounded-full bg-black px-5 py-2.5 text-lg font-bold text-white shadow-lg sm:px-6 sm:py-3 sm:text-2xl lg:flex lg:h-[clamp(4rem,4.84vw,5.5rem)] lg:w-[clamp(11rem,13.8vw,15rem)] lg:items-center lg:justify-center lg:px-0 lg:py-0 lg:text-[clamp(1.75rem,2.1vw,2.6rem)]">
             Develop
           </span>
@@ -29,27 +49,27 @@ export function Hero() {
           </span>
         </div>
 
-        <div className="order-1 mx-auto flex w-full max-w-[300px] items-center justify-center sm:max-w-[380px] md:max-w-[460px] lg:max-w-[820px] lg:order-2 xl:max-w-[960px]">
+        <div className="order-2 mx-auto flex w-full max-w-[400px] items-center justify-center sm:max-w-[520px] md:max-w-[560px] lg:max-w-[820px] lg:order-2 xl:max-w-[960px]">
           <img
             src={portrait}
             alt="Naima El Baz, full-stack developer"
             width={950}
             height={1150}
-            className="relative z-10 h-auto w-full max-h-[420px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[520px] md:max-h-[620px] lg:max-h-[900px] xl:max-h-[1050px]"
+            className="relative z-10 h-auto w-full max-h-[520px] object-contain drop-shadow-2xl animate-[scale-in_0.7s_ease-out] sm:max-h-[620px] md:max-h-[700px] lg:max-h-[900px] lg:scale-110 xl:max-h-[1050px]"
           />
         </div>
 
         <div className="order-3 min-w-0 max-w-[480px] animate-fade-in lg:order-3 lg:justify-self-end xl:translate-x-1" style={{ animationDelay: "250ms" }}>
-          <p className="font-display text-[clamp(1.5rem,3vw,2.5rem)] leading-none text-cream">
+          <p className="font-display text-[clamp(1.25rem,2.8vw,2.25rem)] leading-none text-cream">
             Hello, <span className="text-copper">I&apos;m</span>
           </p>
-          <h1 className="mt-1 font-display text-[clamp(2.4rem,5vw,5rem)] leading-none text-copper">
+          <h1 className="mt-1 font-display text-[clamp(2rem,4.5vw,4rem)] leading-none text-copper">
             NAIMA EL BAZ
           </h1>
-          <p className="mt-3 font-display text-[clamp(1.1rem,2vw,2rem)] tracking-wide text-cream">
+          <p className="mt-3 font-display text-[clamp(1rem,1.8vw,1.75rem)] tracking-wide text-cream">
             Full-stack Developer
           </p>
-          <ul className="mt-4 space-y-2 text-sm leading-relaxed text-cream/70 sm:text-base lg:text-lg">
+          <ul className="mt-4 space-y-2 text-sm leading-relaxed text-cream/70 sm:text-base lg:text-base">
             <li>I design and build full-stack web products end-to-end — from clean, scalable code to interfaces people actually enjoy using.</li>
             <li>My focus is simple: fast load times, thoughtful UX, and details that hold up under real-world use.</li>
           </ul>
@@ -79,7 +99,7 @@ export function Hero() {
         <a
           href="#contact"
           aria-label="Contact Me"
-          className="pointer-events-auto group absolute bottom-20 right-4 flex h-12 items-center gap-2 rounded-full border border-cream/25 bg-ink/90 px-4 text-sm font-semibold text-cream shadow-lg backdrop-blur sm:bottom-28 sm:left-12 sm:h-36 sm:w-36 sm:flex-col sm:justify-center sm:rounded-full sm:border-0 sm:bg-transparent sm:p-0 sm:text-inherit sm:shadow-none sm:backdrop-blur-none"
+          className="pointer-events-auto group absolute bottom-20 right-4 flex h-12 items-center gap-2 rounded-full border border-cream/25 bg-ink/90 px-4 text-sm font-semibold text-cream shadow-lg backdrop-blur sm:bottom-28 sm:left-auto sm:right-4 sm:h-36 sm:w-36 sm:flex-col sm:justify-center sm:rounded-full sm:border-0 sm:bg-transparent sm:p-0 sm:text-inherit sm:shadow-none sm:backdrop-blur-none lg:left-12 lg:right-auto"
         >
           <svg
             viewBox="0 0 100 100"

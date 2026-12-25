@@ -43,18 +43,18 @@ export function Screenshots({ images, title }: { images: string[]; title: string
         role="region"
         aria-label={`${title} screenshots`}
         onScroll={updateActive}
-        className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-3 scrollbar-none"
       >
         {images.map((src, index) => (
           <figure
             key={src}
-            className="w-full shrink-0 snap-start overflow-hidden rounded-2xl border border-cream/15 bg-ink p-2"
+            className="w-full shrink-0 snap-start overflow-hidden rounded-[1.75rem] border border-cream/15 bg-ink p-2"
           >
             <img
               src={src}
               alt={`${title} screenshot ${index + 1}`}
               loading="lazy"
-              className="aspect-[16/10] w-full rounded-xl bg-black object-contain"
+              className="block h-auto w-full rounded-4xl bg-black object-contain"
             />
           </figure>
         ))}

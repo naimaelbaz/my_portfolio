@@ -52,7 +52,15 @@ const marqueeCSS = `
   }
 `;
 
-function SkillMarquee({ items, direction = 'left', speed = 28 }) {
+function SkillMarquee({
+  items,
+  direction = 'left',
+  speed = 28,
+}: {
+  items: typeof skillList;
+  direction?: 'left' | 'right';
+  speed?: number;
+}) {
   const repeated = [...items, ...items];
 
   return (
